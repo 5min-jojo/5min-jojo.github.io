@@ -681,5 +681,52 @@
     "url": "https://newswitch.jp/p/46546"
    }
   ]
+ },
+ {
+  "name": "株式会社ハーモニック・ドライブ・システムズ",
+  "securities_code": "6324",
+  "market": "東証プライム",
+  "fiscal_year_end": "3月",
+  "headquarters": "",
+  "founder": "",
+  "summary": "薄くたわむ歯車を使った減速機「ハーモニックドライブ」（波動歯車装置）をつくるメーカー。ガタがほとんどなく小さく軽いことから、産業用ロボットや半導体製造装置などに使われる。",
+  "origin": "波動歯車は1955年に米国のC.W.マッサーが発明した技術。1970年10月、長谷川歯車と米国USM社の合弁で設立された。2026年2月に東証プライム市場へ移行。",
+  "latest_results": "2026年3月期の売上高は595億円、営業利益は25億円で、前の期から大きく回復した。ロボット向け・半導体製造装置向けの売上が伸びた。",
+  "as_of": "2026年12月10日時点の公開資料（主に有価証券報告書と2026年3月期の決算短信）",
+  "episode": 15,
+  "episode_url": "https://5min-jojo.com/ep/015.html",
+  "markdown_url": "https://5min-jojo.com/ep/015.md",
+  "sources": [
+   {
+    "id": "S1",
+    "name": "ハーモニック・ドライブ・システムズ 有価証券報告書【沿革】※EDINET原本の抜粋（kitaishihon.com）",
+    "url": "https://kitaishihon.com/company/6324/story"
+   },
+   {
+    "id": "S2",
+    "name": "ハーモニック・ドライブ・システムズ 2026年3月期 決算短信",
+    "url": "https://www2.jpx.co.jp/disc/63240/081220260511521357_tse-acedjpsm-63240-20260513363240-ixbrl.htm"
+   },
+   {
+    "id": "S3",
+    "name": "松井証券 ハーモニック・ドライブ・システムズ 決算情報（2026年3月期の売上高・営業利益）",
+    "url": "https://finance.matsui.co.jp/stock/6324/settlement/index"
+   },
+   {
+    "id": "S4",
+    "name": "Harmonic Drive LLC「C. W. Musser」（発明者の紹介）",
+    "url": "https://legacy.harmonicdrive.net/aboutus/musser/"
+   },
+   {
+    "id": "S5",
+    "name": "Wikipedia（英語）「Strain wave gearing」（仕組み・特長・アポロ月面車での使用）",
+    "url": "https://en.wikipedia.org/wiki/Strain_wave_gearing"
+   },
+   {
+    "id": "S6",
+    "name": "モネックス証券 銘柄スカウター「2026年3月期 業績予想の上方修正」（ロボット向け・半導体製造装置向けの伸び）",
+    "url": "https://scouter.monex.co.jp/news/detail/6324_20260424_ann_20260424_153014_2"
+   }
+  ]
  }
 ]
