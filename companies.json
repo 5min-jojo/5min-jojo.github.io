@@ -1,0 +1,633 @@
+[
+ {
+  "name": "ヒューリック株式会社",
+  "securities_code": "3003",
+  "market": "東証プライム",
+  "fiscal_year_end": "12月",
+  "headquarters": "",
+  "founder": "",
+  "summary": "東京23区の駅の近くを中心に約250件の賃貸物件を持つ不動産会社。ホテル・旅館（ザ・ゲートホテル、ふふ）や保険の事業も手がける。",
+  "origin": "1957年、旧富士銀行（現みずほ銀行）の店舗ビルを管理する日本橋興業として設立。2007年にヒューリックへ社名を変更し、2008年に東証一部に上場した。",
+  "latest_results": "2025年12月期の営業収益は7274億円、経常利益は1729億円（前期比12%増）。",
+  "as_of": "2026年12月4日時点の公開資料（主に2026年3月17日提出の有価証券報告書）",
+  "episode": 1,
+  "episode_url": "https://5min-jojo.com/ep/001.html",
+  "markdown_url": "https://5min-jojo.com/ep/001.md",
+  "sources": [
+   {
+    "id": "S1",
+    "name": "ヒューリック 有価証券報告書 第96期（2025年12月期、2026年3月17日提出）",
+    "url": "https://disclosure2dl.edinet-fsa.go.jp/searchdocument/pdf/S100XR5L.pdf"
+   },
+   {
+    "id": "S2",
+    "name": "ヒューリック 2025年12月期 決算短信（2026年1月29日）",
+    "url": "https://www2.jpx.co.jp/disc/30030/081220260128539955_tse-acedjpsm-30030-20260129330030-ixbrl.htm"
+   },
+   {
+    "id": "S3",
+    "name": "ヒューリック 個人投資家向け会社説明資料（2026年6月、楽天証券掲載）",
+    "url": "https://www.rakuten-sec.co.jp/web/special/hulic/pdf/pdf-01.pdf"
+   },
+   {
+    "id": "S4",
+    "name": "ヒューリック 中長期経営計画（2026-2036）",
+    "url": "https://www.hulic.co.jp/ir/strategy/medium_term.html"
+   },
+   {
+    "id": "S5",
+    "name": "ヒューリック 統合報告書2025「成長のあゆみ」",
+    "url": "https://www.hulic.co.jp/ir/library/integratedreport/"
+   },
+   {
+    "id": "S6",
+    "name": "ヒューリック、高齢者施設向け冷凍食品のクックデリを子会社化（日本M&Aセンター、2025年10月31日）",
+    "url": "https://www.nihon-ma.co.jp/news/20251031_3003-9/"
+   }
+  ]
+ },
+ {
+  "name": "三井不動産株式会社",
+  "securities_code": "8801",
+  "market": "東証プライム",
+  "fiscal_year_end": "3月",
+  "headquarters": "東京都中央区日本橋室町",
+  "founder": "",
+  "summary": "オフィスビル、ららぽーとなどの商業施設、マンションなど、街づくりを幅広く手がける総合不動産会社。2021年から東京ドームもグループ会社。",
+  "origin": "1941年7月、三井合名会社の不動産課が独立して設立。1968年に日本初の超高層ビル、霞が関ビルディングを完成させた。",
+  "latest_results": "2026年3月期の売上高は2兆7097億円、事業利益は4451億円。営業収益は14期連続で過去最高。",
+  "as_of": "2026年12月7日時点の公開資料（主に2026年6月24日提出の有価証券報告書）",
+  "episode": 2,
+  "episode_url": "https://5min-jojo.com/ep/002.html",
+  "markdown_url": "https://5min-jojo.com/ep/002.md",
+  "sources": [
+   {
+    "id": "S1",
+    "name": "三井不動産 有価証券報告書 第114期（2026年3月期、2026年6月24日提出）",
+    "url": "https://disclosure2dl.edinet-fsa.go.jp/searchdocument/pdf/S100YHUO.pdf"
+   },
+   {
+    "id": "S2",
+    "name": "三井不動産 2026年3月期 決算短信（2026年5月13日）",
+    "url": "https://www2.jpx.co.jp/disc/88010/081220260512525951_tse-acedjpsm-88010-20260513388010-ixbrl.htm"
+   },
+   {
+    "id": "S3",
+    "name": "三井不動産 2026年3月期 決算説明会（ログミーファイナンス掲載）",
+    "url": "https://finance.logmi.jp/articles/384746"
+   },
+   {
+    "id": "S4",
+    "name": "三井不動産 ニュースリリース「会社創立80周年ならびに記念事業の実施について」（2021年7月14日）",
+    "url": "https://origin.digitalpr.jp/pdf.php?r=49375"
+   },
+   {
+    "id": "S5",
+    "name": "三井不動産 ニュースリリース「日本初の超高層ビル『霞が関ビルディング』が竣工50周年」（2018年4月11日）",
+    "url": "https://digitalpr.jp/r/26733"
+   },
+   {
+    "id": "H1",
+    "name": "ヒューリック 個人投資家向け会社説明資料（2026年6月）※第1回の出典",
+    "url": "https://www.rakuten-sec.co.jp/web/special/hulic/pdf/pdf-01.pdf"
+   },
+   {
+    "id": "H2",
+    "name": "ヒューリック 有価証券報告書 第96期（2026年3月17日提出）※第1回の出典",
+    "url": "https://disclosure2dl.edinet-fsa.go.jp/searchdocument/pdf/S100XR5L.pdf"
+   },
+   {
+    "id": "S6",
+    "name": "三井不動産 2027年3月期 第1四半期決算短信（2026年8月7日）※事業利益の定義",
+    "url": "https://www2.jpx.co.jp/disc/88010/081220260804508257_tse-qcedjpsm-88010-20260807388010-ixbrl.htm"
+   }
+  ]
+ },
+ {
+  "name": "三菱地所株式会社",
+  "securities_code": "8802",
+  "market": "東証プライム",
+  "fiscal_year_end": "3月",
+  "headquarters": "東京都千代田区大手町",
+  "founder": "",
+  "summary": "東京・丸の内を中心に、オフィスビル、住宅、海外事業などを展開する総合不動産会社。",
+  "origin": "1937年5月、三菱合資会社の貸しビル部門を引き継いで設立。源流は、1890年に三菱の社内に丸の内でビルを建てる部署ができたこと。",
+  "latest_results": "2026年3月期の営業収益は1兆7461億円（前期比10.5%増）、営業利益は3297億円。",
+  "as_of": "2026年12月8日時点の公開資料（主に2026年6月24日提出の有価証券報告書）",
+  "episode": 3,
+  "episode_url": "https://5min-jojo.com/ep/003.html",
+  "markdown_url": "https://5min-jojo.com/ep/003.md",
+  "sources": [
+   {
+    "id": "S1",
+    "name": "三菱地所 有価証券報告書 第122期（2026年3月期、2026年6月24日提出）",
+    "url": "https://disclosure2dl.edinet-fsa.go.jp/searchdocument/pdf/S100YBLA.pdf"
+   },
+   {
+    "id": "S2",
+    "name": "三菱地所 2026年3月期 決算短信（2026年5月13日）",
+    "url": "https://www2.jpx.co.jp/disc/88020/081220260512526167_tse-acedjpsm-88020-20260513388020-ixbrl.htm"
+   },
+   {
+    "id": "S3",
+    "name": "三菱地所設計 Yearbook 2019（丸ノ内建築所と三菱一号館）",
+    "url": "https://www.mjd.co.jp/library/company/yearbook/2019/pageindices/index38.html"
+   },
+   {
+    "id": "S4",
+    "name": "三菱地所 会社情報（マイナビ2028 掲載の会社紹介）",
+    "url": "https://job.mynavi.jp/28/pc/search/corp950/outline.html"
+   },
+   {
+    "id": "M1",
+    "name": "三井不動産 有価証券報告書 第114期（2026年6月24日提出）※第2回の出典",
+    "url": "https://disclosure2dl.edinet-fsa.go.jp/searchdocument/pdf/S100YHUO.pdf"
+   }
+  ]
+ },
+ {
+  "name": "住友不動産株式会社",
+  "securities_code": "8830",
+  "market": "東証プライム",
+  "fiscal_year_end": "3月",
+  "headquarters": "東京都新宿区西新宿（新宿NSビル）",
+  "founder": "",
+  "summary": "新宿を拠点に、オフィスビルの賃貸、マンションの分譲、住宅リフォーム「新築そっくりさん」、仲介などを手がける総合不動産会社。",
+  "origin": "1949年12月、住友本社を継承する泉不動産として設立。1957年に住友不動産へ社名を変更した。",
+  "latest_results": "2026年3月期の売上高は1兆577億円、営業利益は2991億円。純利益2125億円は13期連続の過去最高。",
+  "as_of": "2026年12月8日時点の公開資料（主に2026年6月24日提出の有価証券報告書）",
+  "episode": 4,
+  "episode_url": "https://5min-jojo.com/ep/004.html",
+  "markdown_url": "https://5min-jojo.com/ep/004.md",
+  "sources": [
+   {
+    "id": "S1",
+    "name": "住友不動産 有価証券報告書 第93期（2026年3月期、2026年6月24日提出）",
+    "url": "https://disclosure2dl.edinet-fsa.go.jp/searchdocument/pdf/S100YI5D.pdf"
+   },
+   {
+    "id": "S2",
+    "name": "住友不動産 2026年3月期 決算短信（2026年5月13日）",
+    "url": "https://www2.jpx.co.jp/disc/88300/081220260508520680_tse-acedjpsm-88300-20260513388300-ixbrl.htm"
+   },
+   {
+    "id": "M1",
+    "name": "三井不動産 有価証券報告書 第114期（2026年6月24日提出）※第2回の出典",
+    "url": "https://disclosure2dl.edinet-fsa.go.jp/searchdocument/pdf/S100YHUO.pdf"
+   },
+   {
+    "id": "M2",
+    "name": "三菱地所 有価証券報告書 第122期（2026年6月24日提出）※第3回の出典",
+    "url": "https://disclosure2dl.edinet-fsa.go.jp/searchdocument/pdf/S100YBLA.pdf"
+   }
+  ]
+ },
+ {
+  "name": "株式会社AOKIホールディングス",
+  "securities_code": "8214",
+  "market": "東証プライム",
+  "fiscal_year_end": "3月",
+  "headquarters": "",
+  "founder": "青木拡憲",
+  "summary": "紳士服のAOKI・ORIHICAなどのファッション事業と、複合カフェ快活CLUBなどのエンターテイメント事業を2本柱とする会社。",
+  "origin": "1958年、創業者の青木拡憲氏が長野県の篠ノ井で紳士服の個人店を開業。1976年に現在の会社を設立し、2003年に快活CLUBを始めた。",
+  "latest_results": "2026年3月期の売上高は1945億円、営業利益は169億円。ファッション事業の売上高は1028億円、エンターテイメント事業は767億円。",
+  "as_of": "2026年12月8日時点の公開資料（主に2026年3月期の有価証券報告書と決算資料）",
+  "episode": 5,
+  "episode_url": "https://5min-jojo.com/ep/005.html",
+  "markdown_url": "https://5min-jojo.com/ep/005.md",
+  "sources": [
+   {
+    "id": "S1",
+    "name": "AOKIホールディングス 有価証券報告書（2026年3月期）※EDINET原本のテキスト転載（edinetdb.jp）",
+    "url": "https://edinetdb.jp/company/E03116/text?fy=2026"
+   },
+   {
+    "id": "S2",
+    "name": "AOKIホールディングス 2026年3月期 決算短信（2026年5月12日）",
+    "url": "https://www2.jpx.co.jp/disc/82140/081220260508520915_tse-acedjpsm-82140-20260512382140-ixbrl.htm"
+   },
+   {
+    "id": "S3",
+    "name": "AOKIホールディングス 2026年3月期 決算補足説明資料（2026年5月12日）",
+    "url": "https://www2.jpx.co.jp/disc/82140/140120260508520905.pdf"
+   },
+   {
+    "id": "S4",
+    "name": "AOKIホールディングス 2026年3月期 決算説明会資料（2026年5月22日）",
+    "url": "https://ir.aoki-hd.co.jp/ja/news/news/auto_20260521543164/main/0/link/26.3_setsumeikai.pdf"
+   },
+   {
+    "id": "S5",
+    "name": "AOKIグループ紹介資料「AOKIグループの革新の歩み」",
+    "url": "https://aoki-hd.co.jp/irb_cmn/aoki_gp.pdf"
+   },
+   {
+    "id": "S6",
+    "name": "株式会社AOKI 会社情報（マイナビ2028 掲載の会社紹介）",
+    "url": "https://job.mynavi.jp/28/pc/search/corp95487/outline.html"
+   },
+   {
+    "id": "S7",
+    "name": "FASHIONSNAP「紳士服業界で首位交代 AOKI HDが青山商事を抜きトップに」（2026年5月13日）",
+    "url": "https://www.fashionsnap.com/article/2026-05-13/aoki-aoyama-result/"
+   }
+  ]
+ },
+ {
+  "name": "株式会社セカンドリテイリング",
+  "securities_code": "2681",
+  "market": "旧ゲオホールディングス、東証プライム",
+  "fiscal_year_end": "3月",
+  "headquarters": "",
+  "founder": "遠藤結城",
+  "summary": "リユースショップ「セカンドストリート」を国内外に展開し、ゲオショップも運営する会社。2026年3月末のグループ店舗数は2274店。2026年10月にゲオホールディングスから社名を変更。",
+  "origin": "1986年6月、創業者の遠藤結城氏が愛知県豊田市にビデオレンタル店を開いたのが始まり。2008年にセカンドストリートの運営会社をグループに迎えた。",
+  "latest_results": "2026年3月期の売上高は4812億円（前期比12.5%増）、営業利益は142億円。リユースの売上高は3006億円。",
+  "as_of": "2026年12月9日時点の公開資料（主に有価証券報告書と2026年3月期の決算説明資料）",
+  "episode": 6,
+  "episode_url": "https://5min-jojo.com/ep/006.html",
+  "markdown_url": "https://5min-jojo.com/ep/006.md",
+  "sources": [
+   {
+    "id": "S1",
+    "name": "ゲオホールディングス 有価証券報告書【沿革】※EDINET原本のテキスト転載（edinetdb.jp）",
+    "url": "https://edinetdb.jp/company/E03367/text"
+   },
+   {
+    "id": "S2",
+    "name": "ゲオホールディングス 2026年3月期 決算説明資料（2026年5月）",
+    "url": "https://www2.jpx.co.jp/disc/26810/140120260506517347.pdf"
+   },
+   {
+    "id": "S3",
+    "name": "ゲオホールディングス プレスリリース「2026年10月1日、株式会社セカンドリテイリングに社名変更」（電ファミニコゲーマー掲載の全文）",
+    "url": "https://news.denfaminicogamer.jp/news/250730v"
+   },
+   {
+    "id": "S4",
+    "name": "プレジデントオンライン 遠藤結蔵社長インタビュー「消費者の暇つぶしはスマホに代わっていた」",
+    "url": "https://president.jp/articles/-/121916"
+   },
+   {
+    "id": "S5",
+    "name": "みんかぶ「セカンドリテイリング 決算情報」（2027年3月期 第2四半期）",
+    "url": "https://s.minkabu.jp/stock/2681/settlement"
+   }
+  ]
+ },
+ {
+  "name": "株式会社トレジャー・ファクトリー",
+  "securities_code": "3093",
+  "market": "東証プライム",
+  "fiscal_year_end": "2月",
+  "headquarters": "",
+  "founder": "野坂英吾",
+  "summary": "総合リユース店「トレジャーファクトリー」や衣料専門の「トレファクスタイル」などを、国内外に300店以上展開するリユース企業。",
+  "origin": "1995年、大学生だった野坂英吾氏が起業。同年10月、東京都足立区に1号店「トレジャーファクトリー足立本店」を開いた。2007年に東証マザーズに上場。",
+  "latest_results": "2026年2月期の売上高は485億円（前期比15%増）、営業利益は47億円で過去最高。既存店の売上は2021年9月から60か月連続で前年同月を上回った。",
+  "as_of": "2026年12月9日時点の公開資料（主に有価証券報告書と2026年2月期の決算説明資料）",
+  "episode": 7,
+  "episode_url": "https://5min-jojo.com/ep/007.html",
+  "markdown_url": "https://5min-jojo.com/ep/007.md",
+  "sources": [
+   {
+    "id": "S1",
+    "name": "トレジャー・ファクトリー 有価証券報告書【沿革】※EDINET原本のテキスト転載（edinetdb.jp）",
+    "url": "https://edinetdb.jp/company/E03520/text"
+   },
+   {
+    "id": "S2",
+    "name": "トレジャー・ファクトリー 2026年2月期 決算説明資料（2026年4月）",
+    "url": "https://assets.finboard.net/tdnet-filings/20260408500447.pdf"
+   },
+   {
+    "id": "S3",
+    "name": "トレジャー・ファクトリー 2026年2月期 決算短信",
+    "url": "https://www2.jpx.co.jp/disc/30930/081220260406598893_tse-acedjpsm-30930-20260409330930-ixbrl.htm"
+   },
+   {
+    "id": "S4",
+    "name": "logmi Finance 2027年2月期 第2四半期 個人投資家・機関投資家合同IRセミナー（野坂英吾社長の説明）",
+    "url": "https://finance.logmi.jp/386014"
+   },
+   {
+    "id": "S5",
+    "name": "東洋経済オンライン「雌伏30年、リユース『トレファク』が大化けしていた」",
+    "url": "https://toyokeizai.net/articles/-/848042"
+   },
+   {
+    "id": "S6",
+    "name": "日刊ゲンダイDIGITAL 連載「トレジャー・ファクトリー 野坂英吾社長」<4>（無料公開部分）",
+    "url": "https://www.nikkan-gendai.com/articles/view/money/283569"
+   }
+  ]
+ },
+ {
+  "name": "ブックオフグループホールディングス株式会社",
+  "securities_code": "9278",
+  "market": "東証プライム",
+  "fiscal_year_end": "5月",
+  "headquarters": "",
+  "founder": "坂本孝",
+  "summary": "本、トレカ・ホビー、衣料などのリユース店を国内で約700店展開し、米国やマレーシアにも出店している会社。",
+  "origin": "1990年、神奈川県相模原市の35坪の店舗から始まった。創業者は坂本孝氏。1991年からフランチャイズ展開を始めた。",
+  "latest_results": "2026年5月期の売上高は1301億円、経常利益は47億円で、いずれも過去最高。国内のブックオフでは、トレカ・ホビーの売上が本を上回って最大になった。",
+  "as_of": "2026年12月9日時点の公開資料（主に有価証券報告書と2026年5月期の決算説明会）",
+  "episode": 8,
+  "episode_url": "https://5min-jojo.com/ep/008.html",
+  "markdown_url": "https://5min-jojo.com/ep/008.md",
+  "sources": [
+   {
+    "id": "S1",
+    "name": "ブックオフグループホールディングス 有価証券報告書【沿革】※EDINET原本のテキスト転載（edinetdb.jp）",
+    "url": "https://edinetdb.jp/company/E34102/text"
+   },
+   {
+    "id": "S2",
+    "name": "logmi Finance ブックオフグループホールディングス 2026年5月期 決算説明会（堀内康隆社長の説明）",
+    "url": "https://finance.logmi.jp/385269"
+   },
+   {
+    "id": "S3",
+    "name": "ブックオフグループホールディングス プレスリリース「2026年5月期決算 売上高・経常利益 過去最高更新」（PR TIMES）",
+    "url": "https://prtimes.jp/main/html/rd/p/000000163.000123523.html"
+   },
+   {
+    "id": "S4",
+    "name": "ブックオフグループホールディングス 2026年5月期 決算短信",
+    "url": "https://www2.jpx.co.jp/disc/92780/081220260713592248_tse-acedjpsm-92780-20260713392780-ixbrl.htm"
+   },
+   {
+    "id": "S5",
+    "name": "ブックオフグループ プレスリリース（店舗オープンのお知らせ内「ブックオフグループについて」）",
+    "url": "https://www.zaikei.co.jp/releases/2240825/"
+   },
+   {
+    "id": "S6",
+    "name": "The社史「坂本孝氏がBOOKOFFを創業（1990年）」※有報・当時の業界誌を出典とする整理",
+    "url": "https://the-shashi.com/tse/9278/decisions/founding-1990/"
+   }
+  ]
+ },
+ {
+  "name": "株式会社ハードオフコーポレーション",
+  "securities_code": "2674",
+  "market": "東証プライム",
+  "fiscal_year_end": "3月",
+  "headquarters": "新潟県新発田市",
+  "founder": "山本善政",
+  "summary": "「ハードオフ」「オフハウス」「ホビーオフ」などのリユース店を展開し、ブックオフのフランチャイズ店も運営する会社。2026年3月末で直営とFCを合わせて1078店。",
+  "origin": "1972年、山本善政氏が新潟県新発田市でオーディオ専門店「サウンド北越」を創業。1993年2月にリユース店「ハードオフ」を開発した。",
+  "latest_results": "2026年3月期の売上高は392億円（前期比17%増）で、売上・利益とも過去最高。",
+  "as_of": "2026年12月9日時点の公開資料（主に有価証券報告書と2026年3月期の決算説明資料）",
+  "episode": 9,
+  "episode_url": "https://5min-jojo.com/ep/009.html",
+  "markdown_url": "https://5min-jojo.com/ep/009.md",
+  "sources": [
+   {
+    "id": "S1",
+    "name": "ハードオフコーポレーション 有価証券報告書【沿革】※EDINET原本のテキスト転載（edinetdb.jp）",
+    "url": "https://edinetdb.jp/company/E03361/text"
+   },
+   {
+    "id": "S2",
+    "name": "ハードオフコーポレーション 2026年3月期 決算説明資料",
+    "url": "https://www2.jpx.co.jp/disc/26740/140120260515539128.pdf"
+   },
+   {
+    "id": "S3",
+    "name": "ハードオフコーポレーション 2026年3月期 決算概要（2026年5月12日）",
+    "url": "https://www2.jpx.co.jp/disc/26740/140120260508520713.pdf"
+   },
+   {
+    "id": "S4",
+    "name": "ORICON NEWS 山本太郎社長インタビュー（ハードオフ誕生とジャンク品）",
+    "url": "https://www.oricon.co.jp/special/59042/2/"
+   },
+   {
+    "id": "S5",
+    "name": "現代ビジネス「ハードオフ社長がいま明かす『ジャンク品』誕生秘話」",
+    "url": "https://gendai.media/articles/-/129564"
+   },
+   {
+    "id": "S6",
+    "name": "edinetdb.jp ハードオフコーポレーション 決算説明資料の要約（店舗数・売上構成）",
+    "url": "https://edinetdb.jp/company/E03361/presentations/"
+   }
+  ]
+ },
+ {
+  "name": "株式会社コメ兵ホールディングス",
+  "securities_code": "2780",
+  "market": "東証スタンダード",
+  "fiscal_year_end": "3月",
+  "headquarters": "愛知県名古屋市",
+  "founder": "石原大二",
+  "summary": "ブランド品・宝石・時計などを買い取って販売するリユース企業。タイヤ・ホイール事業も手がける。",
+  "origin": "1947年、創業者の石原大二氏が名古屋・大須で古着屋「米兵」を開業。屋号は明治時代に愛知県半田市で始まった米屋に由来する。",
+  "latest_results": "2026年3月期の売上高は2217億円（前期比39%増）、営業利益は92億円で、いずれも過去最高。",
+  "as_of": "2026年12月10日時点の公開資料（主に有価証券報告書と2026年3月期の決算資料）",
+  "episode": 10,
+  "episode_url": "https://5min-jojo.com/ep/010.html",
+  "markdown_url": "https://5min-jojo.com/ep/010.md",
+  "sources": [
+   {
+    "id": "S1",
+    "name": "コメ兵ホールディングス 有価証券報告書【沿革】（2026年3月期）※EDINET原本のテキスト転載（kitaishihon.com）",
+    "url": "https://kitaishihon.com/company/2780/story"
+   },
+   {
+    "id": "S2",
+    "name": "コメ兵ホールディングス 2026年3月期 決算短信（TDnet配信の要約）",
+    "url": "https://nikkeiyosoku.com/stock/tanshin/081220260514533833"
+   },
+   {
+    "id": "S3",
+    "name": "コメ兵ホールディングス 2025年3月期 決算説明資料（会社概要の数字）",
+    "url": "https://www2.jpx.co.jp/disc/27800/140120250514550777.pdf"
+   },
+   {
+    "id": "S4",
+    "name": "J-CAST ニュース「『コメ兵』の中古ブランド品販売、好調続く」（屋号の由来）",
+    "url": "https://www.j-cast.com/2014/08/17212955.html"
+   },
+   {
+    "id": "S5",
+    "name": "FASHIONSNAP「コメ兵26年3月期は過去最高業績」",
+    "url": "https://www.fashionsnap.com/article/2026-05-15/komehyo-2026-result/"
+   },
+   {
+    "id": "S6",
+    "name": "FASHIONSNAP コメ兵ホールディングス特集（沿革・店舗数）",
+    "url": "https://www.fashionsnap.com/article/komehyo/"
+   }
+  ]
+ },
+ {
+  "name": "株式会社メルカリ",
+  "securities_code": "4385",
+  "market": "東証プライム",
+  "fiscal_year_end": "6月",
+  "headquarters": "",
+  "founder": "山田進太郎",
+  "summary": "個人どうしが売り買いできるフリマアプリ「メルカリ」と、決済「メルペイ」などのフィンテック事業、米国事業を展開する会社。",
+  "origin": "2013年2月、東京・六本木で株式会社コウゾウとして設立し、同年7月にアプリの提供を始めた。創業者は山田進太郎氏。2018年6月に東証マザーズに上場。",
+  "latest_results": "2026年6月期の売上収益は2292億円（前期比19%増）。マーケットプレイス、フィンテック、米国の主要3事業がいずれも増収増益で、過去最高益。",
+  "as_of": "2026年12月10日時点の公開資料（主に有価証券報告書と2026年6月期の決算）",
+  "episode": 11,
+  "episode_url": "https://5min-jojo.com/ep/011.html",
+  "markdown_url": "https://5min-jojo.com/ep/011.md",
+  "sources": [
+   {
+    "id": "S1",
+    "name": "メルカリ 有価証券報告書【沿革】※EDINET原本の転載（kitaishihon.com）",
+    "url": "https://kitaishihon.com/company/4385/story"
+   },
+   {
+    "id": "S2",
+    "name": "AdverTimes「メルカリ、売上2292億円・コア営業利益60%増で過去最高」（2026年6月期決算）",
+    "url": "https://www.advertimes.com/20260806/article553174/"
+   },
+   {
+    "id": "S3",
+    "name": "業界ダイジェスト「メルカリ、2026年6月期通期決算」",
+    "url": "https://www.gyokaidigest.com/companies/mercari/report/2026-FY"
+   },
+   {
+    "id": "S4",
+    "name": "ITmedia ビジネスオンライン「過去最高益のメルカリ 山田CEOが語るAIで会社が“劇的に変わった”1年」",
+    "url": "https://www.itmedia.co.jp/business/articles/2608/06/news066.html"
+   },
+   {
+    "id": "S5",
+    "name": "Impress Watch「変わり続けるメルカリ」山田進太郎CEOインタビュー（10周年）",
+    "url": "https://www.watch.impress.co.jp/docs/topic/1534259.html"
+   },
+   {
+    "id": "S6",
+    "name": "日経BP 書籍『メルカリ 希代のスタートアップ、野心と焦りと挑戦の5年間』内容紹介",
+    "url": "https://bookplus.nikkei.com/atcl/catalog/18/P89500/"
+   }
+  ]
+ },
+ {
+  "name": "株式会社安川電機",
+  "securities_code": "6506",
+  "market": "東証プライム",
+  "fiscal_year_end": "2月",
+  "headquarters": "福岡県北九州市",
+  "founder": "安川第五郎",
+  "summary": "産業用ロボット「MOTOMAN」、ACサーボモータ、インバータをつくるメーカー。",
+  "origin": "1915年7月に北九州で創業。創業者は安川第五郎氏、発起人は父の安川敬一郎氏。1969年に「メカトロニクス」の商標を出願し、1977年に日本初の全電気式産業用ロボットを発売した。",
+  "latest_results": "2026年2月期の売上収益は5421億円、営業利益は473億円。ロボット事業の売上収益は2470億円、モーションコントロール事業は2361億円。",
+  "as_of": "2026年12月10日時点の公開資料（主に有価証券報告書と2026年2月期の決算）",
+  "episode": 12,
+  "episode_url": "https://5min-jojo.com/ep/012.html",
+  "markdown_url": "https://5min-jojo.com/ep/012.md",
+  "sources": [
+   {
+    "id": "S1",
+    "name": "安川電機 有価証券報告書【沿革】※EDINET原本の抜粋（kitaishihon.com）",
+    "url": "https://kitaishihon.com/company/6506/story"
+   },
+   {
+    "id": "S2",
+    "name": "安川電機 2026年2月期 決算短信",
+    "url": "https://assets.finboard.net/tdnet-filings/20260410501758.pdf"
+   },
+   {
+    "id": "S3",
+    "name": "電波新聞デジタル「安川電機の26年2月期、ロボット受注など堅調で増収 利益は減少」",
+    "url": "https://dempa-digital.com/?p=712981"
+   },
+   {
+    "id": "S4",
+    "name": "安川電機 統合報告書2017（技術と製品の歴史のページ）",
+    "url": "https://www.yaskawa.co.jp/wp-content/uploads/2017/07/ar2017_07-08.pdf"
+   },
+   {
+    "id": "S5",
+    "name": "MONOist「産業用ロボットの累積出荷台数が50万台を達成」",
+    "url": "https://monoist.itmedia.co.jp/mn/articles/2104/15/news031.html"
+   },
+   {
+    "id": "S6",
+    "name": "The社史「メカトロニクスの商標登録出願（1969年）」※当時の会社年鑑などを出典とする整理",
+    "url": "https://the-shashi.com/tse/6506/decisions/mechatronics-trademark-1969/"
+   },
+   {
+    "id": "S7",
+    "name": "安川電機 個人投資家様向け会社説明会資料（2026年2月）",
+    "url": "https://www.yaskawa.co.jp/wp-content/uploads/2026/02/202602_briefings_file.pdf"
+   },
+   {
+    "id": "S8",
+    "name": "安川電機 統合報告書2016（創業者のページ）",
+    "url": "https://www.yaskawa.co.jp/wp-content/uploads/2016/08/ar2016-7_8.pdf"
+   },
+   {
+    "id": "S9",
+    "name": "東洋経済オンライン 安川電機「モートマン エルテン」開発の記事",
+    "url": "https://toyokeizai.net/articles/-/904351"
+   },
+   {
+    "id": "S10",
+    "name": "Wikipedia「安川第五郎」",
+    "url": "https://ja.wikipedia.org/wiki/%E5%AE%89%E5%B7%9D%E7%AC%AC%E4%BA%94%E9%83%8E"
+   }
+  ]
+ },
+ {
+  "name": "ファナック株式会社",
+  "securities_code": "6954",
+  "market": "東証プライム",
+  "fiscal_year_end": "3月",
+  "headquarters": "山梨県南都留郡忍野村",
+  "founder": "稲葉清右衛門（NC開発の責任者、のち社長）",
+  "summary": "工作機械を動かすNC装置（数値制御装置）と産業用ロボットをつくるメーカー。",
+  "origin": "1956年に富士通の社内プロジェクトとしてNCの開発が始まり、1972年5月に富士通のNC部門が分離して設立された。開発を率いたのは稲葉清右衛門氏。",
+  "latest_results": "2026年3月期の売上高は8578億円、営業利益は1838億円（前期比約16%増）。ロボット部門が売上の約44%を占める。",
+  "as_of": "2026年12月10日時点の公開資料（主に有価証券報告書と2026年3月期の決算短信）",
+  "episode": 13,
+  "episode_url": "https://5min-jojo.com/ep/013.html",
+  "markdown_url": "https://5min-jojo.com/ep/013.md",
+  "sources": [
+   {
+    "id": "S1",
+    "name": "ファナック 有価証券報告書【沿革】※EDINET原本の抜粋（kitaishihon.com）",
+    "url": "https://kitaishihon.com/company/6954/story"
+   },
+   {
+    "id": "S2",
+    "name": "ファナック 2026年3月期 決算短信",
+    "url": "https://assets.minkabu.jp/news/article_media_content/urn:newsml:tdnet.info:20260417505759/140120260417505759.pdf"
+   },
+   {
+    "id": "S3",
+    "name": "The社史 ファナック「創業経緯」※有報・稲葉清右衛門氏の著書・当時の経済誌を出典とする整理",
+    "url": "https://the-shashi.com/tse/6954/founding/"
+   },
+   {
+    "id": "S4",
+    "name": "The社史 ファナック「富士通『3C構想』の制御部門から分社したNC専業メーカー」",
+    "url": "https://the-shashi.com/tse/6954/decisions/founding-1972/"
+   },
+   {
+    "id": "S5",
+    "name": "ダイヤモンド・オンライン ファナックと稲葉清右衛門氏の記事",
+    "url": "https://diamond.jp/articles/-/285994"
+   },
+   {
+    "id": "S6",
+    "name": "ONE CAREER PLUS ファナック 2026年3月期の部門別売上（決算短信・決算説明会資料を出典とする整理）",
+    "url": "https://plus.onecareer.jp/articles/1573"
+   },
+   {
+    "id": "S7",
+    "name": "ニュースイッチ（日刊工業新聞）ファナック 27年3月期の上方修正",
+    "url": "https://newswitch.jp/p/50631"
+   }
+  ]
+ }
+]

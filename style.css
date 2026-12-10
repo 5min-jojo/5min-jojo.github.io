@@ -1,0 +1,38 @@
+/* VOICE: 落ち着いた学習ノート。IDEA: 会社四季報の索引カード。PICTURE: 番号札と社名の大きな組み。
+   COLOUR: 白地・墨・朱（株価の上げの赤）を差し色、深い青緑の帯。TYPE: Zen Kaku Gothic New。LAYOUT: 1カラムの読み物＋索引。 */
+:root{color-scheme:light dark;--bg:light-dark(#ffffff,#0e1416);--ink:light-dark(#15191b,#e9eef0);--sub:light-dark(#5b666b,#9aa8ae);
+--line:light-dark(#e3e7e9,#24302f);--band:light-dark(#0f3d3e,#0b2c2d);--bandink:#eaf4f3;--acc:#e0402a;--card:light-dark(#f5f7f8,#152022)}
+:root[data-theme=light]{color-scheme:light}:root[data-theme=dark]{color-scheme:dark}
+*{box-sizing:border-box;min-width:0}
+body{margin:0;background:var(--bg);color:var(--ink);font:16px/1.8 "Zen Kaku Gothic New","Hiragino Sans","Noto Sans JP",sans-serif;overflow-x:clip}
+a{color:inherit;text-underline-offset:3px}a:hover{color:var(--acc)}
+.wrap{max-width:760px;margin:0 auto;padding:0 max(5vw,16px)}
+header.top{background:var(--band);color:var(--bandink)}
+header.top .wrap{display:flex;gap:16px;align-items:center;justify-content:space-between;padding-block:14px;flex-wrap:wrap}
+header.top a{text-decoration:none;font-weight:700}header.top nav{display:flex;gap:16px;font-size:14px}
+.hero{background:var(--band);color:var(--bandink);padding:28px 0 40px}
+.hero h1{font-size:clamp(32px,6vw,48px);line-height:1.1;margin:0 0 12px;text-wrap:balance}
+.hero p{margin:0;max-width:34em;opacity:.9}
+.badge{display:inline-flex;align-items:center;gap:6px;font-size:13px;border:1px solid currentColor;border-radius:99px;padding:2px 10px;margin-top:16px}
+h2{font-size:22px;line-height:1.3;margin:40px 0 12px}
+.list{list-style:none;margin:0;padding:0;border-top:1px solid var(--line)}
+.list li{border-bottom:1px solid var(--line)}
+.list a{display:grid;grid-template-columns:3.2em minmax(0,1fr);gap:12px;padding:14px 0;text-decoration:none}
+.no{font-weight:900;font-size:22px;color:var(--acc);line-height:1.2}
+.nm{font-weight:700;font-size:18px;line-height:1.4}.nm small{font-weight:400;color:var(--sub);font-size:13px;margin-left:6px}
+.ds{color:var(--sub);font-size:14px;line-height:1.6;display:block;margin-top:2px}
+.meta{display:flex;flex-wrap:wrap;gap:8px 16px;font-size:14px;color:var(--sub);margin:8px 0 0}
+.listen{display:inline-block;margin-top:20px;background:var(--acc);color:#fff;text-decoration:none;font-weight:700;padding:12px 20px;border-radius:8px;min-height:44px}
+.listen:hover{color:#fff;opacity:.9}
+.tx p{margin:0 0 14px;display:grid;grid-template-columns:3.4em minmax(0,1fr);gap:8px}
+.tx b{font-size:14px;color:var(--sub);padding-top:2px}.tx .K b{color:var(--acc)}
+sup a{font-size:11px;color:var(--sub);text-decoration:none;margin-left:2px}
+.facts th{width:7em;color:var(--sub);font-size:13px;vertical-align:top}h3{font-size:17px;margin:20px 0 4px}
+.src{font-size:14px;line-height:1.6;padding-left:1.4em}.src li{margin-bottom:8px;overflow-wrap:anywhere}
+.card{background:var(--card);border-radius:10px;padding:16px 18px;margin:12px 0}
+details summary{cursor:pointer;font-weight:700;min-height:44px;display:flex;align-items:center}
+table{width:100%;border-collapse:collapse;font-size:15px}th,td{text-align:left;padding:10px 8px;border-bottom:1px solid var(--line)}th{color:var(--sub);font-weight:400;font-size:13px}
+td.r{text-align:right;white-space:nowrap}
+footer{margin-top:56px;border-top:1px solid var(--line);padding:24px 0 48px;font-size:13px;color:var(--sub)}
+@media (prefers-reduced-motion:reduce){*,*::before,*::after{animation:none!important;transition:none!important}}
+@media(max-width:600px){.tx p{grid-template-columns:1fr;gap:0}.hide-s{display:none}}
