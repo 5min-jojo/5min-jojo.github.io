@@ -629,5 +629,57 @@
     "url": "https://newswitch.jp/p/50631"
    }
   ]
+ },
+ {
+  "name": "ナブテスコ株式会社",
+  "securities_code": "6268",
+  "market": "東証プライム",
+  "fiscal_year_end": "12月",
+  "headquarters": "",
+  "founder": "",
+  "summary": "産業用ロボットの関節に使われる精密減速機、鉄道車両用のブレーキやドア、航空機の部品、建物用の自動ドアなど、機械の動きを支える部品をつくる会社。中大型の産業用ロボット関節用の精密減速機で世界シェア約60%。",
+  "origin": "2003年9月、鉄道車両用ブレーキの日本エヤーブレーキを源流とするナブコと、帝人から分かれた帝人製機が経営統合して設立。2004年10月に両社を吸収合併した。",
+  "latest_results": "2025年12月期の売上高は3079億円、営業利益は207億円。中国向けを中心に精密減速機の需要が伸びた。",
+  "as_of": "2026年12月10日時点の公開資料（主に2025年12月期の有価証券報告書）",
+  "episode": 14,
+  "episode_url": "https://5min-jojo.com/ep/014.html",
+  "markdown_url": "https://5min-jojo.com/ep/014.md",
+  "sources": [
+   {
+    "id": "S1",
+    "name": "ナブテスコ 有価証券報告書【沿革】※EDINET原本の抜粋（kitaishihon.com）",
+    "url": "https://kitaishihon.com/company/6268/story"
+   },
+   {
+    "id": "S2",
+    "name": "ナブテスコ 有価証券報告書（2025年12月期）",
+    "url": "https://disclosure2dl.edinet-fsa.go.jp/searchdocument/pdf/S100XTOY.pdf"
+   },
+   {
+    "id": "S3",
+    "name": "ナブテスコ 精密減速機RVの製品紹介（イプロス掲載）",
+    "url": "https://www.ipros.com/cg2/精密減速機/"
+   },
+   {
+    "id": "S4",
+    "name": "マイナビ2028 ナブテスコ 会社概要（建物用自動ドアのシェア）",
+    "url": "https://job.mynavi.jp/28/pc/search/corp71205/outline.html"
+   },
+   {
+    "id": "S5",
+    "name": "マイナビ2027 ナブテスコ 会社概要（鉄道・航空機器のシェア）",
+    "url": "https://job.mynavi.jp/27/pc/search/corp71205/outline.html"
+   },
+   {
+    "id": "S6",
+    "name": "松井証券 ナブテスコ 決算情報（2025年12月期の営業利益）",
+    "url": "https://finance.matsui.co.jp/stock/6268/settlement/index"
+   },
+   {
+    "id": "S7",
+    "name": "ニュースイッチ「営業益50%増...ナブテスコの通期予想、上方修正の要因」",
+    "url": "https://newswitch.jp/p/46546"
+   }
+  ]
  }
 ]
