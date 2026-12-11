@@ -775,5 +775,47 @@
     "url": "https://www2.jpx.co.jp/disc/62730/140120260514534222.pdf"
    }
   ]
+ },
+ {
+  "name": "株式会社キーエンス",
+  "securities_code": "6861",
+  "market": "東証プライム",
+  "fiscal_year_end": "3月",
+  "headquarters": "",
+  "founder": "滝崎武光",
+  "summary": "工場の自動化に使うセンサー、測定器、画像処理システム、顕微鏡などを企画・開発し、直販で届けるメーカー。自社で工場を持たないファブレス経営で、営業利益率は50%を超える。",
+  "origin": "1972年、滝崎武光氏が兵庫県伊丹市でリード電機を創立。1974年に株式会社化し、1986年10月に社名をキーエンスへ変更した。1985年に初の海外子会社を米国に設立。",
+  "latest_results": "2026年3月期の売上高は1兆1692億円（前期比10.4%増）、営業利益は5957億円で、営業利益率は約51%。純利益は4451億円で5期連続の過去最高。",
+  "as_of": "2026年12月11日時点の公開資料（主に有価証券報告書と2026年3月期の決算短信）",
+  "episode": 17,
+  "episode_url": "https://5min-jojo.com/ep/017.html",
+  "markdown_url": "https://5min-jojo.com/ep/017.md",
+  "sources": [
+   {
+    "id": "S1",
+    "name": "キーエンス 有価証券報告書【沿革】※EDINET原本の抜粋（kitaishihon.com）",
+    "url": "https://kitaishihon.com/company/6861/story"
+   },
+   {
+    "id": "S2",
+    "name": "キーエンス 2026年3月期 決算短信",
+    "url": "https://www2.jpx.co.jp/disc/68610/081220260418506301_tse-acedjpsm-68610-20260424368610-ixbrl.htm"
+   },
+   {
+    "id": "S3",
+    "name": "ロイター（ビジネス+IT掲載）「キーエンス、26年3月期の純利益11.7%増」",
+    "url": "https://www.sbbit.jp/article/refers/185156"
+   },
+   {
+    "id": "S4",
+    "name": "LIMO「キーエンスの2026年3月期通期決算分析」（粗利率・営業利益率、ファブレスと直販のビジネスモデル）",
+    "url": "https://finance.limo.media/articles/533?page=1"
+   },
+   {
+    "id": "S5",
+    "name": "業界ダイジェスト「キーエンス・2026年3月期通期」（営業利益率・自己資本比率）",
+    "url": "https://www.gyokaidigest.com/companies/keyence/report/2026-FY"
+   }
+  ]
  }
 ]
