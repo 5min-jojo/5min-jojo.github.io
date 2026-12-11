@@ -864,5 +864,255 @@
     "url": "https://dempa-digital.com/article/714394"
    }
   ]
+ },
+ {
+  "name": "東京応化工業株式会社",
+  "securities_code": "4186",
+  "market": "東証プライム",
+  "fiscal_year_end": "12月",
+  "headquarters": "神奈川県川崎市",
+  "founder": "向井繁正",
+  "summary": "半導体の回路の型をつくる感光性の材料、フォトレジストで世界シェア1位（24.7%）。半導体の製造工程で使う高純度化学薬品も手がける。",
+  "origin": "1936年に向井繁正が個人で始めた東京応化研究所が起点。炭鉱の安全灯の電池に使う精製苛性カリを作った。1940年10月に川崎市で東京応化工業株式会社となった。",
+  "latest_results": "2025年12月期の売上高は2370億円（前期比17.9%増）、営業利益は473億円（同43.2%増）で、2期連続の過去最高。生成AI関連の需要拡大が追い風になった。",
+  "as_of": "2026年12月11日時点の公開資料（主に有価証券報告書と2025年12月期の決算短信）",
+  "episode": 19,
+  "episode_url": "https://5min-jojo.com/ep/019.html",
+  "markdown_url": "https://5min-jojo.com/ep/019.md",
+  "sources": [
+   {
+    "id": "S1",
+    "name": "東京応化工業 有価証券報告書【沿革】※EDINET原本の抜粋（kitaishihon.com）",
+    "url": "https://kitaishihon.com/company/4186/story"
+   },
+   {
+    "id": "S2",
+    "name": "東京応化工業 2025年12月期 決算短信",
+    "url": "https://www2.jpx.co.jp/disc/41860/081220260209551175_tse-acedjpsm-41860-20260209341860-ixbrl.htm"
+   },
+   {
+    "id": "S3",
+    "name": "The社史 東京応化工業 第1章「東京応化工業の設立とフォトレジスト専業路線」※証券アナリストジャーナルなどを出典とする整理",
+    "url": "https://the-shashi.com/tse/4186/chapter-1/"
+   },
+   {
+    "id": "S4",
+    "name": "東京応化工業 個人投資家向け説明会の書き起こし（みんかぶ／ログミー）",
+    "url": "https://minkabu.jp/news/4388832"
+   },
+   {
+    "id": "S5",
+    "name": "電波新聞デジタル「東京応化工業の25年12月期、生成AI関連などがけん引し大幅増収増益」",
+    "url": "https://dempa-digital.com/?p=708115"
+   },
+   {
+    "id": "S6",
+    "name": "東洋経済オンライン「世界シェア25%! 東京応化工業が半導体『EUVフォトレジスト』で独走する理由」",
+    "url": "https://toyokeizai.net/articles/-/913203"
+   }
+  ]
+ },
+ {
+  "name": "東京エレクトロン株式会社",
+  "securities_code": "8035",
+  "market": "東証プライム",
+  "fiscal_year_end": "3月",
+  "headquarters": "東京都港区",
+  "founder": "久保徳雄・小高敏夫",
+  "summary": "半導体製造装置で国内トップ、世界4位のメーカー。フォトレジストを塗って現像する装置（コータ／デベロッパ）では世界シェア91%。",
+  "origin": "1963年11月、東京放送の出資（資本金500万円）で東京エレクトロン研究所として設立。輸出入を手がける商社から始まり、1968年に拡散炉の国内生産を始めて製造装置メーカーになった。",
+  "latest_results": "2026年3月期の売上高は2兆4435億円、純利益は5744億円で、どちらも過去最高。営業利益は研究開発費を2778億円に増やした影響で6249億円だった。",
+  "as_of": "2026年12月11日時点の公開資料（主に有価証券報告書と2026年3月期の決算短信）",
+  "episode": 20,
+  "episode_url": "https://5min-jojo.com/ep/020.html",
+  "markdown_url": "https://5min-jojo.com/ep/020.md",
+  "sources": [
+   {
+    "id": "S1",
+    "name": "東京エレクトロン 有価証券報告書【沿革】※EDINET原本の抜粋（kitaishihon.com）",
+    "url": "https://kitaishihon.com/company/8035/story"
+   },
+   {
+    "id": "S2",
+    "name": "東京エレクトロン 2026年3月期 決算短信",
+    "url": "https://www2.jpx.co.jp/disc/80350/081220260413502285_tse-acedjpsm-80350-20260413502285-ixbrl.htm"
+   },
+   {
+    "id": "S3",
+    "name": "The社史 東京エレクトロン 第1章 ※日経ビジネス・証券アナリストジャーナルなどを出典とする整理",
+    "url": "https://the-shashi.com/tse/8035/chapter-1/"
+   },
+   {
+    "id": "S4",
+    "name": "シェアードリサーチ 東京エレクトロン（8035）企業レポート",
+    "url": "https://sharedresearch.jp/ja/companies/8035"
+   },
+   {
+    "id": "S5",
+    "name": "ビジネスジャーナル「東京エレクトロン最高益の裏側」",
+    "url": "https://biz-journal.jp/company/post_394533.html"
+   },
+   {
+    "id": "S6",
+    "name": "SEAJ Journal No.132「わが社の歴史」東京エレクトロン",
+    "url": "https://www.seaj.or.jp/file/no132.pdf"
+   }
+  ]
+ },
+ {
+  "name": "株式会社ディスコ",
+  "securities_code": "6146",
+  "market": "東証プライム",
+  "fiscal_year_end": "3月",
+  "headquarters": "東京都大田区",
+  "founder": "関家三男",
+  "summary": "半導体ウエハーを切る・削る・磨く精密加工装置のメーカー。ダイシング装置で世界シェア7〜8割、研削装置で6〜7割。刃などの消耗品も自社で作る。",
+  "origin": "1937年5月、関家三男が広島県呉市で工業用砥石の第一製砥所を創業。極薄の砥石を使いこなす機械を自ら開発し、1975年に半導体用ダイシングソーを発売。1977年にディスコへ社名を変えた。",
+  "latest_results": "2026年3月期の売上高は4368億円（前期比11.1%増）で初めて4000億円を超え、営業利益は1849億円。6期連続で過去最高益を更新した。",
+  "as_of": "2026年12月11日時点の公開資料（主に有価証券報告書と2026年3月期の決算短信）",
+  "episode": 21,
+  "episode_url": "https://5min-jojo.com/ep/021.html",
+  "markdown_url": "https://5min-jojo.com/ep/021.md",
+  "sources": [
+   {
+    "id": "S1",
+    "name": "ディスコ 有価証券報告書【沿革】※EDINET原本の抜粋（kitaishihon.com）",
+    "url": "https://kitaishihon.com/company/6146/story"
+   },
+   {
+    "id": "S2",
+    "name": "ディスコ 2026年3月期 決算短信",
+    "url": "https://www2.jpx.co.jp/disc/61460/081220260420506569_tse-acedjpsm-61460-20260422361460-ixbrl.htm"
+   },
+   {
+    "id": "S3",
+    "name": "The社史 ディスコ 第1章「関家三男の第一製砥所創業と薄物レジノイド砥石の独自開発」",
+    "url": "https://the-shashi.com/tse/6146/chapter-1/"
+   },
+   {
+    "id": "S4",
+    "name": "The社史 ディスコ「切断装置の自社開発と、砥石・装置・使い方を一社で担う体制への転換」",
+    "url": "https://the-shashi.com/tse/6146/decisions/dicing-saw-1975/"
+   },
+   {
+    "id": "S5",
+    "name": "EE Times Japan「ディスコは6期連続最高益、売上高は初の4000億円突破」",
+    "url": "https://eetimes.itmedia.co.jp/ee/articles/2604/23/news056.html"
+   },
+   {
+    "id": "S6",
+    "name": "呉市「市長のディスコ桑畑工場訪問」資料",
+    "url": "https://www.city.kure.lg.jp/uploaded/attachment/64316.pdf"
+   },
+   {
+    "id": "S7",
+    "name": "Strainer「砥石屋から世界トップ企業へ！半導体装置メーカー『ディスコ』の独自戦略に迫る」",
+    "url": "https://strainer.jp/notes/8682"
+   },
+   {
+    "id": "S8",
+    "name": "EE Times Japan「ディスコは6期連続最高益」2ページ目（設備投資）",
+    "url": "https://eetimes.itmedia.co.jp/ee/articles/2604/23/news056_2.html"
+   }
+  ]
+ },
+ {
+  "name": "レーザーテック株式会社",
+  "securities_code": "6920",
+  "market": "東証プライム",
+  "fiscal_year_end": "6月",
+  "headquarters": "神奈川県横浜市",
+  "founder": "内山康",
+  "summary": "半導体の回路の原版であるフォトマスクや、その材料のマスクブランクスの欠陥を見つける検査装置のメーカー。EUVの光を使った検査装置を世界で初めて開発した。",
+  "origin": "1960年7月、内山康が東京都目黒区で東京ITV研究所を設立し、X線テレビカメラの開発・製造を始めた。1976年にフォトマスク欠陥検査装置を世界で初めて開発し、1986年にレーザーテックへ社名を変えた。",
+  "latest_results": "2026年6月期の売上高は2305億円、営業利益は1053億円（営業利益率45.7%）。受注高は2375億円で前期の2倍以上に回復し、2027年6月期は売上高2900億円を見込む。",
+  "as_of": "2026年12月11日時点の公開資料（主に有価証券報告書と2026年6月期の決算）",
+  "episode": 22,
+  "episode_url": "https://5min-jojo.com/ep/022.html",
+  "markdown_url": "https://5min-jojo.com/ep/022.md",
+  "sources": [
+   {
+    "id": "S1",
+    "name": "レーザーテック 有価証券報告書【沿革】※EDINET原本の抜粋（kitaishihon.com）",
+    "url": "https://kitaishihon.com/company/6920/story"
+   },
+   {
+    "id": "S2",
+    "name": "業界ダイジェスト「レーザーテック、2026年6月期通期決算」",
+    "url": "https://www.gyokaidigest.com/companies/lasertec/report/2026-FY"
+   },
+   {
+    "id": "S3",
+    "name": "楽天証券トウシル「レーザーテック 2026年6月期決算」",
+    "url": "https://media.rakuten-sec.net/articles/-/53216"
+   },
+   {
+    "id": "S4",
+    "name": "SEAJ Journal No.155「わが社の歴史」レーザーテック",
+    "url": "https://www.seaj.or.jp/file/no155.pdf"
+   },
+   {
+    "id": "S5",
+    "name": "ビジネスジャーナル「ニッチ分野で世界シェア100%…レーザーテック、最強の検査装置メーカーの秘密」",
+    "url": "https://biz-journal.jp/company/post_308890.html"
+   },
+   {
+    "id": "S6",
+    "name": "NEDO 実用化ドキュメント（レーザーテック、フォトマスクの説明）",
+    "url": "https://www.nedo.go.jp/content/800003462.pdf"
+   }
+  ]
+ },
+ {
+  "name": "株式会社アドバンテスト",
+  "securities_code": "6857",
+  "market": "東証プライム",
+  "fiscal_year_end": "3月",
+  "headquarters": "東京都千代田区",
+  "founder": "武田郁夫",
+  "summary": "完成した半導体が設計どおりに動くかを確かめる、半導体テスト装置の世界最大手。テストする半導体を運ぶ装置なども手がける。",
+  "origin": "1954年12月、武田郁夫が愛知県豊橋市で電子計測器メーカーのタケダ理研工業を設立。1972年に国産初のICテストシステムを発売し、1976年の富士通の資本参加を経て、1985年にアドバンテストへ社名を変えた。",
+  "latest_results": "2026年3月期の売上高は1兆1286億円（前期比44.7%増）で初めて1兆円を超え、営業利益は4991億円。いずれも過去最高で、AI向けの高性能半導体やHBMのテスト需要が伸びた。",
+  "as_of": "2026年12月11日時点の公開資料（主に有価証券報告書と2026年3月期の決算）",
+  "episode": 23,
+  "episode_url": "https://5min-jojo.com/ep/023.html",
+  "markdown_url": "https://5min-jojo.com/ep/023.md",
+  "sources": [
+   {
+    "id": "S1",
+    "name": "アドバンテスト 有価証券報告書【沿革】※EDINET原本の抜粋（kitaishihon.com）",
+    "url": "https://kitaishihon.com/company/6857/story"
+   },
+   {
+    "id": "S2",
+    "name": "業界ダイジェスト「アドバンテスト・2026年3月期通期」",
+    "url": "https://www.gyokaidigest.com/companies/advantest/report/2026-FY"
+   },
+   {
+    "id": "S3",
+    "name": "The社史 アドバンテスト「豊橋でタケダ理研工業を創業」",
+    "url": "https://the-shashi.com/tse/6857/decisions/takeda-riken-founding-1954/"
+   },
+   {
+    "id": "S4",
+    "name": "アドバンテスト「アドバンテストを知る」（個人投資家向けページ）",
+    "url": "https://www.advantest.com/ja/investors/individual-investors/understand/"
+   },
+   {
+    "id": "S5",
+    "name": "アドバンテスト「アドバンテストのあゆみ」",
+    "url": "https://www.advantest.com/ja/about/history/"
+   },
+   {
+    "id": "S6",
+    "name": "アドバンテスト「半導体テストのおおまかな手順」（個人投資家向けページ）",
+    "url": "https://www.advantest.com/ja/investors/individual-investors/business-fields.html"
+   },
+   {
+    "id": "S7",
+    "name": "明和町 町長コラム「AIの半導体需要はどこまで伸びるか vol.2」",
+    "url": "https://www.town.meiwa.gunma.jp/material/files/group/3/chouchoucoramu150.pdf"
+   }
+  ]
  }
 ]
