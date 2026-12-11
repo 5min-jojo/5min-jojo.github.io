@@ -817,5 +817,52 @@
     "url": "https://www.gyokaidigest.com/companies/keyence/report/2026-FY"
    }
   ]
+ },
+ {
+  "name": "信越化学工業株式会社",
+  "securities_code": "4063",
+  "market": "東証プライム",
+  "fiscal_year_end": "3月",
+  "headquarters": "東京都千代田区丸の内",
+  "founder": "",
+  "summary": "半導体の土台となるシリコンウエハー（半導体シリコン）と、塩化ビニル樹脂でともに世界1位の化学メーカー。フォトレジストやマスクブランクスなどの半導体材料、シリコーン、レアアース磁石なども手がける。",
+  "origin": "1926年9月、信濃電気と日本窒素肥料の共同出資で、肥料をつくる信越窒素肥料として発足。1940年に信越化学工業へ社名を変更し、1953年にシリコーン、1960年に半導体シリコンの製造を始めた。",
+  "latest_results": "2026年3月期の売上高は2兆5739億円（前期比0.5%増）、営業利益は6352億円。AI向けの需要でシリコンウエハーなど電子材料事業が伸び、売上高は1兆157億円になった。",
+  "as_of": "2026年12月11日時点の公開資料（主に有価証券報告書と2026年3月期の決算短信）",
+  "episode": 18,
+  "episode_url": "https://5min-jojo.com/ep/018.html",
+  "markdown_url": "https://5min-jojo.com/ep/018.md",
+  "sources": [
+   {
+    "id": "S1",
+    "name": "信越化学工業 有価証券報告書【沿革】※EDINET原本の抜粋（kitaishihon.com）",
+    "url": "https://kitaishihon.com/company/4063/story"
+   },
+   {
+    "id": "S2",
+    "name": "信越化学工業 2026年3月期 決算短信",
+    "url": "https://www2.jpx.co.jp/disc/40630/081220260428512667_tse-acedjpsm-40630-20260428340630-ixbrl.htm"
+   },
+   {
+    "id": "S3",
+    "name": "The社史 信越化学工業 第1章「信越窒素肥料の設立と日本初のシリコーン事業化」※社史（1992年）などを出典とする整理",
+    "url": "https://the-shashi.com/tse/4063/chapter-1/"
+   },
+   {
+    "id": "S4",
+    "name": "LIMO「信越化学工業の4つの事業セグメント」（統合報告書2026の世界シェア）",
+    "url": "https://limo.media/articles/-/134454"
+   },
+   {
+    "id": "S5",
+    "name": "業界ダイジェスト「信越化学工業・2026年3月期」（セグメント別の売上高・営業利益）",
+    "url": "https://gyokaidigest.com/companies/shinetsu-chemical/report/2026-FY"
+   },
+   {
+    "id": "S6",
+    "name": "電波新聞デジタル「信越化学の26年3月期、増収減益 半導体材料が好調」",
+    "url": "https://dempa-digital.com/article/714394"
+   }
+  ]
  }
 ]
