@@ -728,5 +728,52 @@
     "url": "https://scouter.monex.co.jp/news/detail/6324_20260424_ann_20260424_153014_2"
    }
   ]
+ },
+ {
+  "name": "SMC株式会社",
+  "securities_code": "6273",
+  "market": "東証プライム",
+  "fiscal_year_end": "3月",
+  "headquarters": "",
+  "founder": "高田芳行",
+  "summary": "圧縮した空気で機械を動かす空気圧機器（エアシリンダ、電磁弁、空気をきれいにする機器など）の総合メーカー。世界の販売シェアは約36%、国内は約62%。",
+  "origin": "1959年4月、フィルタ用の焼結金属をつくる焼結金属工業として設立。1961年に空気圧機器へ参入し、1986年4月にSMC株式会社へ社名を変更した。SMCは焼結金属の英語名Sintered MetalとCompanyの頭文字。",
+  "latest_results": "2026年3月期の売上高は8425億円（前期比6.4%増）、営業利益は1906億円で、売上高営業利益率は22.6%。中期目標は売上高1兆円。",
+  "as_of": "2026年12月11日時点の公開資料（主に有価証券報告書・決算短信と会社のIR資料）",
+  "episode": 16,
+  "episode_url": "https://5min-jojo.com/ep/016.html",
+  "markdown_url": "https://5min-jojo.com/ep/016.md",
+  "sources": [
+   {
+    "id": "S1",
+    "name": "SMC 有価証券報告書【沿革】※EDINET原本の抜粋（kitaishihon.com）",
+    "url": "https://kitaishihon.com/company/6273/story"
+   },
+   {
+    "id": "S2",
+    "name": "SMC IR「よくあるご質問」（設立・社名の由来）",
+    "url": "https://www.smcworld.com/ir/ja-jp/faq.html"
+   },
+   {
+    "id": "S3",
+    "name": "SMC IR「SMC早わかり」（世界・国内の販売シェア、従業員数）",
+    "url": "https://www.smcworld.com/ir/ja-jp/investor.html"
+   },
+   {
+    "id": "S4",
+    "name": "SMC（欧州サイト）「SMC Heritage」（創業者の言葉・製品の種類の数）",
+    "url": "https://www.smc.eu/en-gb/company/heritage"
+   },
+   {
+    "id": "S5",
+    "name": "SMC 2026年3月期 決算短信",
+    "url": "https://www2.jpx.co.jp/disc/62730/081220260513531318_tse-acedjpsm-62730-20260514362730-ixbrl.htm"
+   },
+   {
+    "id": "S6",
+    "name": "SMC 2026年3月期 決算説明会資料",
+    "url": "https://www2.jpx.co.jp/disc/62730/140120260514534222.pdf"
+   }
+  ]
  }
 ]
