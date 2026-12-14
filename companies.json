@@ -1114,5 +1114,416 @@
     "url": "https://www.town.meiwa.gunma.jp/material/files/group/3/chouchoucoramu150.pdf"
    }
   ]
+ },
+ {
+  "name": "キオクシアホールディングス株式会社",
+  "securities_code": "285A",
+  "market": "東証プライム",
+  "fiscal_year_end": "3月",
+  "headquarters": "東京都港区",
+  "founder": "",
+  "summary": "電源を切ってもデータが消えないNAND型フラッシュメモリと、それを使ったSSDの専業メーカー。生成AIとデータセンター向けの大容量SSDが伸びている。",
+  "origin": "1987年に東芝が世界で初めてNAND型フラッシュメモリを発明。2017年に東芝のメモリ事業を引き継いで東芝メモリが発足し、2019年にキオクシアへブランドを刷新、2024年12月に東証プライムへ上場した。",
+  "latest_results": "2026年3月期の売上高は2兆3376億円（前期比37.0%増）で2期連続の過去最高。純利益も5544億円で過去最高だった。",
+  "as_of": "2026年12月14日時点の公開資料（主に有価証券報告書と2026年3月期の決算）",
+  "episode": 24,
+  "episode_url": "https://5min-jojo.com/ep/024.html",
+  "markdown_url": "https://5min-jojo.com/ep/024.md",
+  "sources": [
+   {
+    "id": "S1",
+    "name": "キオクシアホールディングス 有価証券報告書【沿革】※EDINET原本の抜粋（kitaishihon.com）",
+    "url": "https://kitaishihon.com/company/285A/story"
+   },
+   {
+    "id": "S2",
+    "name": "The社史 キオクシアHD「NAND型フラッシュメモリの発明」",
+    "url": "https://the-shashi.com/tse/285A/decisions/nand-flash-invention-1987/"
+   },
+   {
+    "id": "S3",
+    "name": "キオクシア「NAND型フラッシュメモリとは」",
+    "url": "https://www.kioxia.com/ja-jp/rd/technology/nand-flash.html"
+   },
+   {
+    "id": "S4",
+    "name": "EE Times Japan「キオクシアの2026年3月期決算、8年ぶりに営業利益が過去最高を更新」",
+    "url": "https://eetimes.itmedia.co.jp/ee/articles/2606/08/news033.html"
+   },
+   {
+    "id": "S5",
+    "name": "ビジネス+IT「キオクシア、26年4〜6月期純利益48倍の8690億円予想」（2026年3月期の純利益）",
+    "url": "https://www.sbbit.jp/article/st/185401"
+   },
+   {
+    "id": "S6",
+    "name": "The社史 キオクシアHD の歴史（2026年3月期の地域別売上・競合）",
+    "url": "https://the-shashi.com/tse/285A/decisions/"
+   },
+   {
+    "id": "S7",
+    "name": "キオクシア「SLC NAND」製品ページ（3次元積層の発表）",
+    "url": "https://www.kioxia.com/ja-jp/business/memory/slc-nand.html"
+   }
+  ]
+ },
+ {
+  "name": "株式会社フジクラ",
+  "securities_code": "5803",
+  "market": "東証プライム",
+  "fiscal_year_end": "3月",
+  "headquarters": "東京都江東区",
+  "founder": "藤倉善八",
+  "summary": "電線・ケーブルの大手。生成AIの広がりで、北米を中心にデータセンター向けの高密度な光ケーブルや光配線の製品が大きく伸びている。",
+  "origin": "1885年、組紐業を営んでいた藤倉善八が絹・綿巻線の製造を始めたのが起源。1910年3月に電線部門が独立して藤倉電線株式会社となり、1992年にフジクラへ社名を変えた。",
+  "latest_results": "2026年3月期の売上高は1兆1823億円（前期比20.7%増）、営業利益は1887億円（同39.2%増）で、売上高と全ての利益項目が過去最高。データセンター向けの情報通信事業が44.7%増えた。",
+  "as_of": "2026年12月14日時点の公開資料（主に有価証券報告書と2026年3月期の決算短信）",
+  "episode": 25,
+  "episode_url": "https://5min-jojo.com/ep/025.html",
+  "markdown_url": "https://5min-jojo.com/ep/025.md",
+  "sources": [
+   {
+    "id": "S1",
+    "name": "フジクラ 有価証券報告書【沿革】※EDINET原本の抜粋（kitaishihon.com）",
+    "url": "https://kitaishihon.com/company/5803/story"
+   },
+   {
+    "id": "S2",
+    "name": "フジクラ 2026年3月期 決算短信",
+    "url": "https://www2.jpx.co.jp/disc/58030/081220260514532598_tse-acedjpsm-58030-20260514358030-ixbrl.htm"
+   },
+   {
+    "id": "S3",
+    "name": "TTCレポート 会員会社紹介「フジクラ」（2021年1月）",
+    "url": "https://ttc.or.jp/download_file/view/7887/1963"
+   },
+   {
+    "id": "S4",
+    "name": "The社史 フジクラ「藤倉電線護謨合名からの電線部門の分離独立と株式会社化」",
+    "url": "https://the-shashi.com/tse/5803/decisions/cable-division-spinoff-1910/"
+   },
+   {
+    "id": "S5",
+    "name": "The社史 フジクラ（光ファイバ時代への備え）",
+    "url": "https://the-shashi.com/tse/5803/"
+   },
+   {
+    "id": "S6",
+    "name": "電波新聞デジタル「フジクラの26年3月期、データセンター向けなどけん引し大幅増収増益」",
+    "url": "https://dempa-digital.com/article/716020"
+   },
+   {
+    "id": "S7",
+    "name": "業界ダイジェスト「フジクラ・2026年3月期」",
+    "url": "https://www.gyokaidigest.com/companies/fujikura/report/2026-FY"
+   }
+  ]
+ },
+ {
+  "name": "さくらインターネット株式会社",
+  "securities_code": "3778",
+  "market": "東証プライム",
+  "fiscal_year_end": "3月",
+  "headquarters": "大阪府大阪市",
+  "founder": "田中邦裕",
+  "summary": "自社のデータセンターで、レンタルサーバーやクラウドを提供する会社。生成AI向けのGPUを使ったクラウドサービスが伸びている。",
+  "origin": "1996年12月、舞鶴工業高等専門学校の学生だった田中邦裕が校内でレンタルサーバーの提供を始めた。1999年8月に大阪市でさくらインターネット株式会社を設立し、2005年10月に東証マザーズへ上場した。",
+  "latest_results": "2026年3月期の売上高は353億円（前期比12.4%増）。先行投資で利益は落ち込んだが、2027年3月期の上期はGPUサービスが大きく伸びて営業黒字に転換し、通期の営業利益を41億円と見込む。",
+  "as_of": "2026年12月14日時点の公開資料（主に有価証券報告書と2026年3月期の決算）",
+  "episode": 26,
+  "episode_url": "https://5min-jojo.com/ep/026.html",
+  "markdown_url": "https://5min-jojo.com/ep/026.md",
+  "sources": [
+   {
+    "id": "S1",
+    "name": "さくらインターネット 有価証券報告書【沿革】※EDINET原本の抜粋（kitaishihon.com）",
+    "url": "https://kitaishihon.com/company/3778/story"
+   },
+   {
+    "id": "S2",
+    "name": "ログミーFinance「さくらインターネット 2026年3月期通期決算説明会」",
+    "url": "https://finance.logmi.jp/articles/384341"
+   },
+   {
+    "id": "S3",
+    "name": "The社史 さくらインターネット 第1章（創業）※統合報告書・週刊東洋経済などを出典とする整理",
+    "url": "https://the-shashi.com/tse/3778/chapter-1/"
+   },
+   {
+    "id": "S4",
+    "name": "さくらインターネット 第27期中間報告書（2025年4月〜9月）",
+    "url": "https://www.sakura.ad.jp/corporate/wp-content/uploads/2025/12/251205-ir_1.pdf"
+   },
+   {
+    "id": "S5",
+    "name": "ビジネス+IT「さくらインターネット、通期予想を上方修正 営業利益41億円へ、GPU基盤が売上けん引」",
+    "url": "https://www.sbbit.jp/article/cont1/187867"
+   },
+   {
+    "id": "S6",
+    "name": "ログミーFinance「さくらインターネット 2025年3月期通期決算説明会」（GPUクラウドの提供開始）",
+    "url": "https://finance.logmi.jp/articles/381491"
+   },
+   {
+    "id": "S7",
+    "name": "Ledge.ai／Web担当者Forum 田中邦裕氏インタビュー（舞鶴高専4年・18歳で創業）",
+    "url": "https://webtan.impress.co.jp/e/2022/04/27/42683"
+   }
+  ]
+ },
+ {
+  "name": "ソフトバンクグループ株式会社",
+  "securities_code": "9984",
+  "market": "東証プライム",
+  "fiscal_year_end": "3月",
+  "headquarters": "東京都港区",
+  "founder": "孫正義",
+  "summary": "通信やインターネットの事業を持ちながら、ビジョン・ファンドなどを通じてAI関連の企業に投資する持株会社。OpenAIへの出資や、半導体設計のArmを持つ。",
+  "origin": "1981年9月、24歳の孫正義が日本ソフトバンクを設立し、パソコン用ソフトの流通業を始めた。1990年にソフトバンク、2015年にソフトバンクグループへ社名を変えた。",
+  "latest_results": "2026年3月期の売上高は7兆7986億円（前期比7.7%増）。純利益は5兆22億円で、日本企業として初めて5兆円を超えた。出資するOpenAIの評価額の上昇が主な理由。",
+  "as_of": "2026年12月14日時点の公開資料（主に有価証券報告書と2026年3月期の決算）",
+  "episode": 27,
+  "episode_url": "https://5min-jojo.com/ep/027.html",
+  "markdown_url": "https://5min-jojo.com/ep/027.md",
+  "sources": [
+   {
+    "id": "S1",
+    "name": "ソフトバンクグループ 有価証券報告書【沿革】※EDINET原本の抜粋（kitaishihon.com）",
+    "url": "https://kitaishihon.com/company/9984/story"
+   },
+   {
+    "id": "S2",
+    "name": "業界ダイジェスト「ソフトバンクグループ・2026年3月期FY」",
+    "url": "https://www.gyokaidigest.com/companies/softbank/report/2026-FY"
+   },
+   {
+    "id": "S3",
+    "name": "The社史 ソフトバンクグループ「孫正義氏が日本ソフトバンクを設立」※有報・日経ビジネスなどを出典とする整理",
+    "url": "https://the-shashi.com/tse/9984/decisions/software-wholesale-founding-1981/"
+   },
+   {
+    "id": "S4",
+    "name": "The社史 ソフトバンクグループ 第1章",
+    "url": "https://the-shashi.com/tse/9984/chapter-1/"
+   },
+   {
+    "id": "S5",
+    "name": "ソフトバンクニュース「平成の30年を振り返る」（社名の由来）",
+    "url": "https://www.softbank.jp/sbnews/entry/20190422_01"
+   },
+   {
+    "id": "S6",
+    "name": "ビジネス+IT「ソフトバンク グループ、国内企業初の純利益5兆円超え」",
+    "url": "https://www.sbbit.jp/article/cont1/185363"
+   },
+   {
+    "id": "S7",
+    "name": "共同通信「ソフトバンクG、純利益5兆円」（OANDA掲載）",
+    "url": "https://www.oanda.jp/lab-education/?p=115983"
+   }
+  ]
+ },
+ {
+  "name": "株式会社日立製作所",
+  "securities_code": "6501",
+  "market": "東証プライム",
+  "fiscal_year_end": "3月",
+  "headquarters": "東京都千代田区",
+  "founder": "小平浪平",
+  "summary": "電力、鉄道、ITなどを手がける総合電機メーカー。送電網の設備や変圧器など、AIデータセンターに電気を届ける設備の引き合いが強い。",
+  "origin": "1910年、久原鉱業所日立鉱山の付属修理工場で、技術者の小平浪平の指揮のもと国産の5馬力誘導電動機を完成させたのが創業。1920年2月に株式会社日立製作所として独立した。",
+  "latest_results": "2026年3月期の売上収益は10兆5867億円（前期比8.2%増）、純利益は8023億円（同30.3%増）で過去最高。送電網設備の更新やAI向け投資を背景にデータセンター事業などが好調だった。",
+  "as_of": "2026年12月14日時点の公開資料（主に有価証券報告書と2026年3月期の決算）",
+  "episode": 28,
+  "episode_url": "https://5min-jojo.com/ep/028.html",
+  "markdown_url": "https://5min-jojo.com/ep/028.md",
+  "sources": [
+   {
+    "id": "S1",
+    "name": "日立製作所 有価証券報告書【沿革】※EDINET原本の抜粋（kitaishihon.com）",
+    "url": "https://kitaishihon.com/company/6501/story"
+   },
+   {
+    "id": "S2",
+    "name": "マイナビニュース「日立、2026年3月期決算は過去最高益」",
+    "url": "https://news.mynavi.jp/techplus/article/20260430-4403828/"
+   },
+   {
+    "id": "S3",
+    "name": "The社史 日立製作所「日立製作所創業——鉱山の修理工場から自前主義で興した国産電機メーカー」",
+    "url": "https://the-shashi.com/tse/6501/decisions/founding-1910/"
+   },
+   {
+    "id": "S4",
+    "name": "日立製作所 ニュースリリース「日立の創業製品『五馬力誘導電動機』の重要文化財への指定について」（2022年11月18日）",
+    "url": "https://www.hitachi.co.jp/New/cnews/month/2022/11/1118a.pdf"
+   },
+   {
+    "id": "S5",
+    "name": "共同通信「日立製作所、純利益が過去最高」（OANDA掲載）",
+    "url": "https://www.oanda.jp/lab-education/market_news/kn_2026042701001724/"
+   },
+   {
+    "id": "S6",
+    "name": "日立製作所「日立の歩み」",
+    "url": "https://www.hitachi.com/ja-jp/about/history/?p=wash_1982"
+   }
+  ]
+ },
+ {
+  "name": "日東紡績株式会社",
+  "securities_code": "3110",
+  "market": "東証プライム",
+  "fiscal_year_end": "3月",
+  "headquarters": "福島県福島市",
+  "founder": "",
+  "summary": "ガラス繊維（グラスファイバー）を軸にした素材メーカー。AIサーバー向けの半導体パッケージ基板に使う、熱で伸び縮みしにくい「Tガラス」のガラスクロスで、世界シェアをほぼ独占する。",
+  "origin": "1898年に郡山絹糸紡績、1918年に福島精練製糸が設立され、1923年4月に日東紡績株式会社が創立された。1938年12月、日本で初めてグラスファイバーの工業化に成功した。",
+  "latest_results": "2026年3月期の売上高は1182億円（前期比8.4%増）、営業利益は208億円（同26.6%増）。AIサーバーや半導体パッケージ基板向けのスペシャルガラスが伸びた。",
+  "as_of": "2026年12月14日時点の公開資料（主に有価証券報告書と2026年3月期の決算短信）",
+  "episode": 29,
+  "episode_url": "https://5min-jojo.com/ep/029.html",
+  "markdown_url": "https://5min-jojo.com/ep/029.md",
+  "sources": [
+   {
+    "id": "S1",
+    "name": "日東紡 有価証券報告書【沿革】※EDINET原本の抜粋（kitaishihon.com）",
+    "url": "https://kitaishihon.com/company/3110/story"
+   },
+   {
+    "id": "S2",
+    "name": "日東紡 2026年3月期 決算短信",
+    "url": "https://www2.jpx.co.jp/disc/31100/081220260512525575_tse-acedjpsm-31100-20260512331100-ixbrl.htm"
+   },
+   {
+    "id": "S3",
+    "name": "ログミーFinance 日東紡績 企業情報（業績推移・本社所在地）",
+    "url": "https://finance.logmi.jp/companies/1064"
+   },
+   {
+    "id": "S4",
+    "name": "東洋経済オンライン「AIサーバー向けガラスで稼ぐ日東紡のニッチ戦略」（社長インタビュー）",
+    "url": "https://toyokeizai.net/articles/-/857851"
+   },
+   {
+    "id": "S5",
+    "name": "東洋経済オンライン「＜基板向けガラスクロス＞独走する日東紡」",
+    "url": "https://toyokeizai.net/articles/-/955113"
+   },
+   {
+    "id": "S6",
+    "name": "ニュースイッチ「投資額150億円…ガラスクロスに商機、日東紡が新工場」",
+    "url": "https://newswitch.jp/p/47097"
+   },
+   {
+    "id": "S7",
+    "name": "経済産業省 認定供給確保計画の概要（日東紡 低熱膨張ガラスクロス）",
+    "url": "https://www.meti.go.jp/policy/economy/economic_security/semicon/nintei_anpohandoutai_keikaku_27.pdf"
+   }
+  ]
+ },
+ {
+  "name": "株式会社村田製作所",
+  "securities_code": "6981",
+  "market": "東証プライム",
+  "fiscal_year_end": "3月",
+  "headquarters": "京都府長岡京市",
+  "founder": "村田昭",
+  "summary": "セラミックを使った電子部品の大手。電圧を安定させ、ノイズを取り除く積層セラミックコンデンサー（MLCC）で世界シェア約4割を持つ。",
+  "origin": "1944年10月、清水焼を家業とする家に育った村田昭が、京都市で個人経営の村田製作所を創業し、セラミックコンデンサの製造を始めた。1950年12月に株式会社となった。",
+  "latest_results": "2026年3月期の売上高は1兆8309億円（前期比5.0%増）で過去最高、営業利益は2818億円。サーバー向けを中心にコンデンサーが伸び、データセンター関連の売上は73.8%増えた。",
+  "as_of": "2026年12月14日時点の公開資料（主に有価証券報告書と2026年3月期の決算）",
+  "episode": 30,
+  "episode_url": "https://5min-jojo.com/ep/030.html",
+  "markdown_url": "https://5min-jojo.com/ep/030.md",
+  "sources": [
+   {
+    "id": "S1",
+    "name": "村田製作所 有価証券報告書【沿革】※EDINET原本の抜粋（kitaishihon.com）",
+    "url": "https://kitaishihon.com/company/6981/story"
+   },
+   {
+    "id": "S2",
+    "name": "EE Times Japan「村田製作所、25年度は売上高が過去最高 データセンター向けは70%増」",
+    "url": "https://eetimes.itmedia.co.jp/ee/articles/2605/01/news074.html"
+   },
+   {
+    "id": "S3",
+    "name": "The社史 村田製作所 第1章「清水焼から磁器コンデンサへの転換」",
+    "url": "https://the-shashi.com/tse/6981/chapter-1/"
+   },
+   {
+    "id": "S4",
+    "name": "The社史 村田製作所（創業期の方針、日経ビジネス1980年3月10日号の発言）",
+    "url": "https://the-shashi.com/tse/6981"
+   },
+   {
+    "id": "S5",
+    "name": "東洋経済オンライン「村田製作所」（MLCCの役割と世界シェア）",
+    "url": "https://toyokeizai.net/articles/-/890001"
+   },
+   {
+    "id": "S6",
+    "name": "EE Times Japan「村田製作所、25年度は売上高が過去最高」2ページ目（用途別売上高）",
+    "url": "https://eetimes.itmedia.co.jp/ee/articles/2605/01/news074_2.html"
+   },
+   {
+    "id": "S7",
+    "name": "TechNews（科技新報）「村田看明年：非常樂觀」（AIサーバーのMLCC搭載数）",
+    "url": "https://technews.tw/?p=1481290"
+   }
+  ]
+ },
+ {
+  "name": "太陽誘電株式会社",
+  "securities_code": "6976",
+  "market": "東証プライム",
+  "fiscal_year_end": "3月",
+  "headquarters": "東京都中央区",
+  "founder": "佐藤彦八",
+  "summary": "コンデンサーやインダクターなどの受動部品の専業メーカー。積層セラミックコンデンサー（MLCC）で村田製作所に続く日本の主要メーカーの1社で、コンデンサーが売上の約7割を占める。",
+  "origin": "1950年3月、誘電体の研究者だった佐藤彦八が東京都杉並区で太陽誘電を設立し、磁器コンデンサなどの生産を始めた。1984年に、ニッケル電極を使った大容量MLCCを世界で初めて商品化した。",
+  "latest_results": "2026年3月期の売上高は3553億円（前期比4.1%増）、営業利益は200億円（同91.2%増）。AIサーバーや自動車向けのコンデンサーが伸びた。",
+  "as_of": "2026年12月14日時点の公開資料（主に有価証券報告書と2026年3月期の決算）",
+  "episode": 31,
+  "episode_url": "https://5min-jojo.com/ep/031.html",
+  "markdown_url": "https://5min-jojo.com/ep/031.md",
+  "sources": [
+   {
+    "id": "S1",
+    "name": "太陽誘電 有価証券報告書【沿革】※EDINET原本の抜粋（kitaishihon.com）",
+    "url": "https://kitaishihon.com/company/6976/story"
+   },
+   {
+    "id": "S2",
+    "name": "EE Times Japan「太陽誘電26年度は営業利益91.2%増 AIサーバ/車載コンデンサー需要で」",
+    "url": "https://eetimes.itmedia.co.jp/ee/articles/2605/11/news075.html"
+   },
+   {
+    "id": "S3",
+    "name": "The社史 太陽誘電（創業者・佐藤彦八と受動部品専業の方針）",
+    "url": "https://the-shashi.com/tse/6976"
+   },
+   {
+    "id": "S4",
+    "name": "The社史 太陽誘電「『脱磁器コンデンサ』方針の表明と新製品領域への多角化」",
+    "url": "https://the-shashi.com/tse/6976/decisions/beyond-ceramic-capacitor-1972/"
+   },
+   {
+    "id": "S5",
+    "name": "業界ダイジェスト「太陽誘電・2026年3月期通期」",
+    "url": "https://www.gyokaidigest.com/companies/taiyo-yuden/report/2026-FY"
+   },
+   {
+    "id": "S6",
+    "name": "EE Times Japan「太陽誘電26年度1Qは増収増益 AI需要でコンデンサーのBBレシオ1.72に」",
+    "url": "https://eetimes.itmedia.co.jp/ee/articles/2608/06/news047_2.html"
+   },
+   {
+    "id": "S7",
+    "name": "CREX「電子部品の品目別シェア」（MLCCの主要メーカー）",
+    "url": "https://www.crex-data.com/industry/machinery/electronic-parts/component-categories"
+   }
+  ]
  }
 ]
