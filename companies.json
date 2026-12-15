@@ -1525,5 +1525,322 @@
     "url": "https://www.crex-data.com/industry/machinery/electronic-parts/component-categories"
    }
   ]
+ },
+ {
+  "name": "任天堂株式会社",
+  "securities_code": "7974",
+  "market": "東証プライム",
+  "fiscal_year_end": "3月",
+  "headquarters": "京都府京都市",
+  "founder": "山内房治郎",
+  "summary": "家庭用ゲーム機とゲームソフトの開発・販売で世界的な会社。今も花札やトランプなどのカードゲームも製造・販売している。",
+  "origin": "1889年、山内房治郎が京都市下京区で花札の製造を始めたのが創業。1902年に日本初のトランプ製造に着手し、1977年に家庭用テレビゲーム機、1983年にファミリーコンピュータを発売した。",
+  "latest_results": "2026年3月期の売上高は2兆3130億円（前期比98.6%増）、営業利益は3601億円（同27.5%増）。Nintendo Switch 2の販売台数は1986万台だった。",
+  "as_of": "2026年12月14日時点の公開資料（主に有価証券報告書と2026年3月期の決算短信）",
+  "episode": 32,
+  "episode_url": "https://5min-jojo.com/ep/032.html",
+  "markdown_url": "https://5min-jojo.com/ep/032.md",
+  "sources": [
+   {
+    "id": "S1",
+    "name": "任天堂「会社の沿革」",
+    "url": "https://www.nintendo.co.jp/corporate/history/"
+   },
+   {
+    "id": "S2",
+    "name": "任天堂 有価証券報告書【沿革】※EDINET原本の抜粋（kitaishihon.com）",
+    "url": "https://kitaishihon.com/company/7974/story"
+   },
+   {
+    "id": "S3",
+    "name": "The社史 任天堂「任天堂創業——山内房治郎氏が京都で興した花札の手工製造と3代の家業承継」",
+    "url": "https://the-shashi.com/tse/7974/decisions/founding-1889/"
+   },
+   {
+    "id": "S4",
+    "name": "The社史 任天堂 第1章（商標の由来・家内工業）※『企業の歴史 明治百年』などを出典とする整理",
+    "url": "https://the-shashi.com/tse/7974/chapter-1/"
+   },
+   {
+    "id": "S5",
+    "name": "gamebiz「任天堂、26年3月期決算は売上高98%増、営業益27%増」",
+    "url": "https://gamebiz.jp/news/425575"
+   },
+   {
+    "id": "S6",
+    "name": "GAME Watch「任天堂、『星のカービィトランプ』2種類を発売」（花札・トランプ事業）",
+    "url": "https://game.watch.impress.co.jp/docs/news/551866.html"
+   },
+   {
+    "id": "S7",
+    "name": "任天堂 2026年3月期 決算短信",
+    "url": "https://www2.jpx.co.jp/disc/79740/140120260501517030.pdf"
+   }
+  ]
+ },
+ {
+  "name": "トヨタ自動車株式会社",
+  "securities_code": "7203",
+  "market": "東証プライム",
+  "fiscal_year_end": "3月",
+  "headquarters": "愛知県豊田市",
+  "founder": "豊田喜一郎",
+  "summary": "世界最大級の自動車メーカー。ハイブリッド車や電気自動車などの電動車の販売は、2026年3月期に初めて年500万台を超えた。",
+  "origin": "1926年に設立された豊田自動織機製作所の中で、1933年9月に自動車の研究を開始。1935年にトラック、1936年に乗用車を発売し、1937年8月にトヨタ自動車工業として分離独立した。",
+  "latest_results": "2026年3月期の売上収益は50兆6849億円（前期比5.5%増）で、日本企業として初めて50兆円を超えた。営業利益は米国関税の影響などで3兆7662億円（同21.5%減）だった。",
+  "as_of": "2026年12月14日時点の公開資料（主に有価証券報告書と2026年3月期の決算）",
+  "episode": 33,
+  "episode_url": "https://5min-jojo.com/ep/033.html",
+  "markdown_url": "https://5min-jojo.com/ep/033.md",
+  "sources": [
+   {
+    "id": "S1",
+    "name": "トヨタ自動車 有価証券報告書【沿革】※EDINET原本の抜粋（kitaishihon.com）",
+    "url": "https://kitaishihon.com/company/7203/story"
+   },
+   {
+    "id": "S2",
+    "name": "The社史 トヨタ自動車 第1章（豊田自動織機製作所の設立とプラット社への特許譲渡）",
+    "url": "https://the-shashi.com/tse/7203/chapter-1/"
+   },
+   {
+    "id": "S3",
+    "name": "Response「豊田喜一郎の足跡を追う」（G型自動織機の組立ラインとトヨタ生産方式）",
+    "url": "https://response.jp/feature/2002/0327/iot_yy0327_01_02.html"
+   },
+   {
+    "id": "S4",
+    "name": "トヨタ自動車「トヨタマークの歩み」（トヨダからトヨタへ）",
+    "url": "https://global.toyota/jp/mobility/toyota-brand/features/emblem/"
+   },
+   {
+    "id": "S5",
+    "name": "BSR web「トヨタ2026年3月期決算、売上高50兆円超えの過去最高も営業益は21.5%減」",
+    "url": "https://bsrweb.jp/article/202082?category_id=news"
+   },
+   {
+    "id": "S6",
+    "name": "ベストカーWeb「史上初の売上高50兆円越え…トヨタ決算会見」",
+    "url": "https://bestcarweb.jp/news/business/1514726"
+   },
+   {
+    "id": "S7",
+    "name": "Car Watch「トヨタ2026年3月期通期決算、HEVやBEVなど電動車両が初の500万台超え」",
+    "url": "https://car.watch.impress.co.jp/img/car/docs/2153/950/html/005_o.jpg.html"
+   },
+   {
+    "id": "S8",
+    "name": "刈谷市「豊田佐吉・喜一郎関連年表」",
+    "url": "https://www.city.kariya.lg.jp/_res/projects/default_project/_page_/001/001/639/20200101_10-11.pdf"
+   }
+  ]
+ },
+ {
+  "name": "ヤマハ株式会社",
+  "securities_code": "7951",
+  "market": "東証プライム",
+  "fiscal_year_end": "3月",
+  "headquarters": "静岡県浜松市",
+  "founder": "山葉寅楠",
+  "summary": "ピアノや電子楽器、管楽器などを作る、楽器の世界最大手。楽器全体の世界シェアは26%、ピアノは39%。音響機器や音楽教室も手がける。",
+  "origin": "1887年、山葉寅楠が浜松の小学校でオルガンを修理し、同年にオルガンの製作に成功した。1897年に日本楽器製造株式会社を設立し、創業100周年の1987年にヤマハへ社名を変えた。",
+  "latest_results": "2026年3月期の売上収益は4653億円（前期比0.7%増）、事業利益は319億円。楽器事業が売上の65.5%を占める。",
+  "as_of": "2026年12月14日時点の公開資料（主に有価証券報告書と2026年3月期の決算）",
+  "episode": 34,
+  "episode_url": "https://5min-jojo.com/ep/034.html",
+  "markdown_url": "https://5min-jojo.com/ep/034.md",
+  "sources": [
+   {
+    "id": "S1",
+    "name": "ヤマハ 有価証券報告書【沿革】※EDINET原本の抜粋（kitaishihon.com）",
+    "url": "https://kitaishihon.com/company/7951/story"
+   },
+   {
+    "id": "S2",
+    "name": "ヤマハ「ヤマハブランドの起源」",
+    "url": "https://www.yamaha.com/ja/about/history/brand/"
+   },
+   {
+    "id": "S3",
+    "name": "BCN「ヤマハの原点 創業者・山葉寅楠のオルガン」",
+    "url": "https://www.bcnretail.com/market/detail/20170613_42978.html"
+   },
+   {
+    "id": "S4",
+    "name": "ヤマハ「企業情報 数字で見るヤマハ」",
+    "url": "https://www.yamaha.com/ja/about/"
+   },
+   {
+    "id": "S5",
+    "name": "ヤマハ「2026年3月期 決算の概要と2027年3月期 業績予想について」",
+    "url": "https://www2.jpx.co.jp/disc/79510/140120260511521342.pdf"
+   },
+   {
+    "id": "S6",
+    "name": "ヤマハ 統合報告書2026（事業別売上収益）",
+    "url": "https://www.yamaha.com/ja/ir/publications/pdf/an-2026-view.pdf"
+   },
+   {
+    "id": "S7",
+    "name": "ヤマハ「個人投資家の皆さまへ 事業紹介」",
+    "url": "https://www.yamaha.com/ja/ir/investor-digest/business/"
+   }
+  ]
+ },
+ {
+  "name": "ブラザー工業株式会社",
+  "securities_code": "6448",
+  "market": "東証プライム",
+  "fiscal_year_end": "3月",
+  "headquarters": "愛知県名古屋市",
+  "founder": "安井兼吉・安井正義",
+  "summary": "プリンターや複合機、ラベルライター、ミシン、工作機械などを作るメーカー。プリンターなどのプリンティング・アンド・ソリューションズ事業が売上の約6割を占める。",
+  "origin": "1908年4月、安井兼吉が名古屋市熱田区で安井ミシン商会を開き、ミシンの修理と部品製造を始めた。長男の安井正義が兄弟とともに家業を継ぎ、1932年に家庭用ミシンの国産化に成功。1962年にブラザー工業へ社名を変えた。",
+  "latest_results": "2026年3月期の売上収益は8935億円（前期比5.3%増）で過去最高。当期利益も676億円で過去最高だった。",
+  "as_of": "2026年12月14日時点の公開資料（主に有価証券報告書と2026年3月期の決算）",
+  "episode": 35,
+  "episode_url": "https://5min-jojo.com/ep/035.html",
+  "markdown_url": "https://5min-jojo.com/ep/035.md",
+  "sources": [
+   {
+    "id": "S1",
+    "name": "ブラザー工業 有価証券報告書【沿革】※EDINET原本の抜粋（kitaishihon.com）",
+    "url": "https://kitaishihon.com/company/6448/story"
+   },
+   {
+    "id": "S2",
+    "name": "The社史 ブラザー工業 第1章 ※有報・『私の履歴書』などを出典とする整理",
+    "url": "https://the-shashi.com/tse/6448/chapter-1/"
+   },
+   {
+    "id": "S3",
+    "name": "The社史 ブラザー工業「家庭用ミシンの国産化」（1932年）",
+    "url": "https://the-shashi.com/tse/6448/decisions/home-sewing-machine-1932/"
+   },
+   {
+    "id": "S4",
+    "name": "ビジネス+IT「ブラザー工業 安井正義」（社名の由来）",
+    "url": "https://www.sbbit.jp/article/cont1/34542"
+   },
+   {
+    "id": "S5",
+    "name": "電波新聞デジタル「ブラザー工業の26年3月期、売上収益過去最高 産業機器が大幅伸長」",
+    "url": "https://dempa-digital.com/article/715111"
+   },
+   {
+    "id": "S6",
+    "name": "The社史 ブラザー工業 セグメント業績の推移",
+    "url": "https://the-shashi.com/tse/6448/financials/segment/"
+   }
+  ]
+ },
+ {
+  "name": "ノリタケ株式会社",
+  "securities_code": "5331",
+  "market": "東証プライム",
+  "fiscal_year_end": "3月",
+  "headquarters": "愛知県名古屋市",
+  "founder": "森村市左衛門",
+  "summary": "工業用の砥石などの工業機材、電子部品向けのセラミック材料、焼成炉などの装置、そして食器を手がけるメーカー。2026年3月期は食器の売上が全体の5%ほどで、工業向けが大半を占める。",
+  "origin": "ニューヨークで陶磁器などを売っていた森村組の首脳が、1904年1月に愛知県の鷹羽村大字則武に日本陶器合名会社を創立。1914年に国内初のディナーセットを完成させた。1907年には自家用の研削砥石の製造も始めている。",
+  "latest_results": "2026年3月期の売上高は1429億円（前期比3.4%増）、営業利益は111億円（同8.8%増）。",
+  "as_of": "2026年12月14日時点の公開資料（主に有価証券報告書と2026年3月期の決算短信）",
+  "episode": 36,
+  "episode_url": "https://5min-jojo.com/ep/036.html",
+  "markdown_url": "https://5min-jojo.com/ep/036.md",
+  "sources": [
+   {
+    "id": "S1",
+    "name": "ノリタケ 有価証券報告書【沿革】※EDINET原本の抜粋（kitaishihon.com）",
+    "url": "https://kitaishihon.com/company/5331/story"
+   },
+   {
+    "id": "S2",
+    "name": "The社史 ノリタケ 第1章「日本陶器合名会社の創立とディナーセットの完成」",
+    "url": "https://the-shashi.com/tse/5331/chapter-1/"
+   },
+   {
+    "id": "S3",
+    "name": "Hiragana Times「ノリタケカンパニーリミテド」（森村組とモリムラブラザーズ）",
+    "url": "https://hiraganatimes.com/?p=3786"
+   },
+   {
+    "id": "S4",
+    "name": "ノリタケ 2026年3月期 決算短信",
+    "url": "https://www2.jpx.co.jp/disc/53310/081220260511521437_tse-acedjpsm-53310-20260512353310-ixbrl.htm"
+   },
+   {
+    "id": "S5",
+    "name": "The社史 ノリタケ セグメント業績の推移",
+    "url": "https://the-shashi.com/tse/5331/financials/segment/"
+   },
+   {
+    "id": "S6",
+    "name": "名古屋学院大学論集「森村グループの軌跡」（白色硬質磁器とディナーセット）",
+    "url": "https://ngu.repo.nii.ac.jp/record/828/files/syakai_vol4103-36.pdf"
+   },
+   {
+    "id": "S7",
+    "name": "ノリタケ 2027年3月期 第1四半期決算短信",
+    "url": "https://www.noritake.co.jp/upload/ir_images/476073bf7d6ef5c2a616f90a08cb3dc7.pdf"
+   },
+   {
+    "id": "S8",
+    "name": "東洋経済オンライン（ノリタケ企画広告）「日本初のディナーセット『セダン』」",
+    "url": "https://toyokeizai.net/articles/-/135878"
+   }
+  ]
+ },
+ {
+  "name": "グンゼ株式会社",
+  "securities_code": "3002",
+  "market": "東証プライム",
+  "fiscal_year_end": "3月",
+  "headquarters": "京都府綾部市",
+  "founder": "波多野鶴吉",
+  "summary": "肌着やストッキングなどのアパレルに加え、プラスチックフィルムなどの機能ソリューション、体内で吸収される医療材料などのメディカル事業を持つ。アパレルは売上の44%。",
+  "origin": "1896年8月、波多野鶴吉が京都府何鹿郡綾部町で、生糸の製造販売を目的に郡是製絲株式会社を設立した。1946年にメリヤス肌着事業を始め、1967年にグンゼへ社名を変えた。",
+  "latest_results": "2026年3月期の売上高は1309億円（前期比4.5%減）、営業利益は48億円。アパレル事業の構造改革を進め、2027年3月期は営業利益88億円（同80.3%増）を計画している。",
+  "as_of": "2026年12月14日時点の公開資料（主に有価証券報告書と2026年3月期の決算）",
+  "episode": 37,
+  "episode_url": "https://5min-jojo.com/ep/037.html",
+  "markdown_url": "https://5min-jojo.com/ep/037.md",
+  "sources": [
+   {
+    "id": "S1",
+    "name": "グンゼ 有価証券報告書【沿革】※EDINET原本の抜粋（kitaishihon.com）",
+    "url": "https://kitaishihon.com/company/3002/story"
+   },
+   {
+    "id": "S2",
+    "name": "京都府「ふるさとトピックス！福知山、舞鶴、綾部」（郡是の社名の由来）",
+    "url": "https://www.pref.kyoto.jp/co-kyoto/special/210512.html"
+   },
+   {
+    "id": "S3",
+    "name": "観光庁 多言語解説文データベース「綾部市グンゼの近代製糸産業景観」",
+    "url": "https://www.mlit.go.jp/tagengo-db/common/001542766.docx"
+   },
+   {
+    "id": "S4",
+    "name": "The社史 グンゼ（メリヤス業への転換）",
+    "url": "https://the-shashi.com/tse/3002/"
+   },
+   {
+    "id": "S5",
+    "name": "FASHIONSNAP「グンゼ2026年3月期決算」",
+    "url": "https://www.fashionsnap.com/article/2026-05-15/gunze-202603-result/"
+   },
+   {
+    "id": "S6",
+    "name": "ログミーFinance グンゼ決算説明（2027年3月期の状況）",
+    "url": "https://finance.logmi.jp/386193"
+   },
+   {
+    "id": "S7",
+    "name": "文藝春秋「グンゼ 祖業をやめてニッチで生きる」",
+    "url": "https://bunshun.jp/bungeishunju/articles/h3827"
+   }
+  ]
  }
 ]
